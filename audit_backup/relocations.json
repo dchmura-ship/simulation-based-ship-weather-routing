@@ -1,0 +1,314 @@
+[
+  {
+    "old": "SOURCE_ROOTS.md",
+    "new": "audit_backup/internal_preparation/SOURCE_ROOTS.md",
+    "sha256": "4ba1c2b7d3d2ce018a1e91de4d0bc56378d2eaa913ac5ef54b1f6635cbaf4d11",
+    "reason": "Internal preparation or reproducible duplicate; original retained outside public tree"
+  },
+  {
+    "old": "REPOSITORY_AUDIT.md",
+    "new": "audit_backup/internal_preparation/REPOSITORY_AUDIT.md",
+    "sha256": "0247be874bfef14a371c4db500c97bf79b735f18aee4212fe203d876cac492a9",
+    "reason": "Internal preparation or reproducible duplicate; original retained outside public tree"
+  },
+  {
+    "old": "DEPENDENCY_CHECK.json",
+    "new": "audit_backup/internal_preparation/DEPENDENCY_CHECK.json",
+    "sha256": "a50a746c0ed239793d2e5a8bb9660b80b38e97da2bcb118ef1bdde607e360c89",
+    "reason": "Internal preparation or reproducible duplicate; original retained outside public tree"
+  },
+  {
+    "old": "IMPORT_INVENTORY.json",
+    "new": "audit_backup/internal_preparation/IMPORT_INVENTORY.json",
+    "sha256": "0bae3a9f54171af5999509a4bf3f91fe943ab1ba02656ef42393df2cfd1ae5f3",
+    "reason": "Internal preparation or reproducible duplicate; original retained outside public tree"
+  },
+  {
+    "old": "INTEGRATION_VALIDATION.json",
+    "new": "audit_backup/internal_preparation/INTEGRATION_VALIDATION.json",
+    "sha256": "85dd07f50b53cb80ff6df5262b23c45830353de484f8a79d1bc29940ab450118",
+    "reason": "Internal preparation or reproducible duplicate; original retained outside public tree"
+  },
+  {
+    "old": "PREPACKAGING_CHECKS.json",
+    "new": "audit_backup/internal_preparation/PREPACKAGING_CHECKS.json",
+    "sha256": "270e71e9b498d49cd58ecfd13df3ba20ddfe943c60ad641cd241d1745dd6db8a",
+    "reason": "Internal preparation or reproducible duplicate; original retained outside public tree"
+  },
+  {
+    "old": "ORIGINAL_FILE_MAPPING.csv",
+    "new": "audit_backup/internal_preparation/ORIGINAL_FILE_MAPPING.csv",
+    "sha256": "daf0ec7e123da94c780f8c3678d1d5a4d89fb1956b94f7132a06018919153204",
+    "reason": "Internal preparation or reproducible duplicate; original retained outside public tree"
+  },
+  {
+    "old": "REPOSITORY_MANIFEST.csv",
+    "new": "audit_backup/internal_preparation/REPOSITORY_MANIFEST.csv",
+    "sha256": "ea7ecda59fce9cd951e0593a4f4698b498c76ca229d7fa020d81d52621aaf82c",
+    "reason": "Internal preparation or reproducible duplicate; original retained outside public tree"
+  },
+  {
+    "old": "SHA256SUMS.txt",
+    "new": "audit_backup/internal_preparation/SHA256SUMS.txt",
+    "sha256": "d58b8da1efd717f2754c47e3d693a38e126cd29f1471acadc79886b93a9fb211",
+    "reason": "Internal preparation or reproducible duplicate; original retained outside public tree"
+  },
+  {
+    "old": "CODE_MODIFICATIONS.json",
+    "new": "simulation-based-ship-weather-routing/docs/provenance/CODE_MODIFICATIONS.json",
+    "sha256": "d1d64387f1628911edff00892aa35f87b4e626efe7daf6d989349aee4bb9043d",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "CODE_MODIFICATIONS.md",
+    "new": "simulation-based-ship-weather-routing/docs/provenance/CODE_MODIFICATIONS.md",
+    "sha256": "2efb406324438e16a1d74cb12dbbdacd46a0c4ec064aaa352bbe70e589ac4eba",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "SOURCE_PROVENANCE_CHECKS.json",
+    "new": "simulation-based-ship-weather-routing/docs/provenance/SOURCE_PROVENANCE_CHECKS.json",
+    "sha256": "f2b573ff3738eae3f4ca6487983a02c0e4c9fee1bbfff6e8d4f42951358605da",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "ENVIRONMENTAL_INPUT_METADATA.json",
+    "new": "simulation-based-ship-weather-routing/docs/data/ENVIRONMENTAL_INPUT_METADATA.json",
+    "sha256": "2c56a659915b31a3380db67dc6762c29032f8db69e44f98d4a0cb8ab955c34d3",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "REQUIRED_EXTERNAL_FILES.json",
+    "new": "simulation-based-ship-weather-routing/docs/data/REQUIRED_EXTERNAL_FILES.json",
+    "sha256": "dca34ea208685369a51d3cacfd3550b075160985c85643cc24d5fb40c6a1b67b",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "COUNT_RECONCILIATION.md",
+    "new": "simulation-based-ship-weather-routing/docs/validation/COUNT_RECONCILIATION.md",
+    "sha256": "4106839156df5dff081341439f3e8d12c608c610ee671dac493de69695b90541",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "MISSING_FILES.md",
+    "new": "simulation-based-ship-weather-routing/docs/validation/MISSING_FILES.md",
+    "sha256": "3283bee51a748312d90ac28ed5b8b69aa3611825c4e056129a0ad720c67a2f54",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "VALIDATION_REPORT.md",
+    "new": "simulation-based-ship-weather-routing/docs/validation/VALIDATION_REPORT.md",
+    "sha256": "8403b170e051a88f28eed761d24199787c71c95c7b2e4de34428c33a8a1c7b1f",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "EXP3/audit/COUNT_AND_CHECKPOINT_AUDIT.json",
+    "new": "simulation-based-ship-weather-routing/docs/provenance/EXP3/COUNT_AND_CHECKPOINT_AUDIT.json",
+    "sha256": "29aef6cda55f8628ea3f0982cebee2a9267a58307ac19979a5ac6fd90859c4fb",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "EXP3/audit/historical_MANIFEST.json",
+    "new": "simulation-based-ship-weather-routing/docs/provenance/EXP3/historical_MANIFEST.json",
+    "sha256": "1259fc44bd0229b47bdbf3c25084dcb57409d0e6019be47a4cb8352eb4514123",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "EXP3/audit/historical_readiness.json",
+    "new": "simulation-based-ship-weather-routing/docs/provenance/EXP3/historical_readiness.json",
+    "sha256": "e46c781c48696c0d8d8f0ca4c30c012382e6da32d91cd5e8a0ee5e7c834aca5d",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "EXP3/audit/SOURCE_PROVENANCE_CHECKS.json",
+    "new": "simulation-based-ship-weather-routing/docs/provenance/EXP3/SOURCE_PROVENANCE_CHECKS.json",
+    "sha256": "e019ae61713b1a96fd4249f252ad6b03427569c862a539db9c9bdf74b3dab0d9",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "EXP3/audit/original/ais_archives.json",
+    "new": "simulation-based-ship-weather-routing/docs/provenance/EXP3/original/ais_archives.json",
+    "sha256": "23d52554719ba6462c3b8a5f4cdfd65d3111633609d5a176e67cf45f30c2b935",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "EXP3/audit/original/cohort_requalification.json",
+    "new": "simulation-based-ship-weather-routing/docs/provenance/EXP3/original/cohort_requalification.json",
+    "sha256": "c3cea342841bfaad508874c6d0073c98bb7a5eb2410caa6f95bbefda3edc9540",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "EXP3/audit/original/design_ais.json",
+    "new": "simulation-based-ship-weather-routing/docs/provenance/EXP3/original/design_ais.json",
+    "sha256": "17f01770705117fddf49084160ad9ee73325d241110dd393cb23041791a5af47",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "EXP3/audit/original/environment.json",
+    "new": "simulation-based-ship-weather-routing/docs/provenance/EXP3/original/environment.json",
+    "sha256": "b413ccde05debde6d5286cd4fcd9a644e852fd17aed043eaf7ea4bab2ddbfcb0",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "EXP3/audit/original/originals_unchanged.json",
+    "new": "simulation-based-ship-weather-routing/docs/provenance/EXP3/original/originals_unchanged.json",
+    "sha256": "77b617cf628dfb093ce52a6c405d5831ada128011fe26c1b1efdc04c02f7fec0",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "EXP3/audit/original/source_audit.json",
+    "new": "simulation-based-ship-weather-routing/docs/provenance/EXP3/original/source_audit.json",
+    "sha256": "52fa36a2569a83fb8323c004c5e8fb6c1820b5ef9a0a04acad0163dd593d570b",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "EXP3/audit/original/summary.json",
+    "new": "simulation-based-ship-weather-routing/docs/provenance/EXP3/original/summary.json",
+    "sha256": "6814692e0b23d1d8e1f72ba06a5f6ed6bd8b2e57ee15ff1afaea1e7f61885253",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "EXP3/REPOSITORY_AUDIT.md",
+    "new": "simulation-based-ship-weather-routing/docs/provenance/EXP3/REPOSITORY_AUDIT.md",
+    "sha256": "14e147fe07edf0cee881ec0f7b4355f6d65aa74358844cc31ab6d9ad8a682705",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "EXP3/CODE_MODIFICATIONS.md",
+    "new": "simulation-based-ship-weather-routing/docs/provenance/EXP3/CODE_MODIFICATIONS.md",
+    "sha256": "423fc53a84c84a5752f7dcb29150c4bcfc305bb98a77188beda1d913af9ba24b",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "EXP3/VALIDATION_REPORT.md",
+    "new": "simulation-based-ship-weather-routing/docs/provenance/EXP3/VALIDATION_REPORT.md",
+    "sha256": "416a7d0e204fddcd8c27fd199161ed430764e0984b656e9340763281cf194f9f",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "EXP3/MISSING_FILES.md",
+    "new": "simulation-based-ship-weather-routing/docs/provenance/EXP3/MISSING_FILES.md",
+    "sha256": "9ab563c909f1c2d2e0ecc58754b5fedffb828b522cfb0331eb02eb02911ee0bb",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "EXP3/results_summary/validation/budget_design.json",
+    "new": "simulation-based-ship-weather-routing/docs/validation/EXP3_historical/budget_design.json",
+    "sha256": "751d85c2bcd221364913d0f5a4967caa571e03d195b8a01e3353450e0ef99dc6",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "EXP3/results_summary/validation/budget_extension_rule.json",
+    "new": "simulation-based-ship-weather-routing/docs/validation/EXP3_historical/budget_extension_rule.json",
+    "sha256": "08c6af0a697db1f429d6f440fcb6db8420bb35ffa773fb5d36f1c4e70b0aa320",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "EXP3/results_summary/validation/delivery_check.json",
+    "new": "simulation-based-ship-weather-routing/docs/validation/EXP3_historical/delivery_check.json",
+    "sha256": "8a6968cdeb1bbae3cb5b463d599543296a1ff8de51559bb34f7f70ae3adb0e65",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "EXP3/results_summary/validation/engine_benchmark.json",
+    "new": "simulation-based-ship-weather-routing/docs/validation/EXP3_historical/engine_benchmark.json",
+    "sha256": "e7cd9dc8cf3cb91c97c382eb10283387d8ccc01e92ef3fc1746cb5939fac5dcb",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "EXP3/results_summary/validation/independent_oracle.json",
+    "new": "simulation-based-ship-weather-routing/docs/validation/EXP3_historical/independent_oracle.json",
+    "sha256": "67be3602a2c2d3a01c71ed2b71f5262892cb002d294003a0331f4d8e794db60b",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "EXP3/results_summary/validation/old_frozen_regression.json",
+    "new": "simulation-based-ship-weather-routing/docs/validation/EXP3_historical/old_frozen_regression.json",
+    "sha256": "6dfd5667f7a653de30547c0d481e26f01d151976fe9d1c5a653943c5bbf4a76e",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "EXP3/results_summary/validation/pipeline_complete.json",
+    "new": "simulation-based-ship-weather-routing/docs/validation/EXP3_historical/pipeline_complete.json",
+    "sha256": "3b57efa699ae2413f8872c78327c2c22c413dd75b5b49c4f4d1fdd40f4349be9",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "EXP3/results_summary/validation/resume_integration.json",
+    "new": "simulation-based-ship-weather-routing/docs/validation/EXP3_historical/resume_integration.json",
+    "sha256": "158604cd77ba85312e454657240cb47c55205283b3c1c4094e5b85682d432fe3",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "EXP3/results_summary/validation/tests.json",
+    "new": "simulation-based-ship-weather-routing/docs/validation/EXP3_historical/tests.json",
+    "sha256": "957bdf02af46478d6f70776af95b1512dd9bb3dcff318d2ec322dd7956aa1fc9",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "EXP3/results_summary/validation/timing.json",
+    "new": "simulation-based-ship-weather-routing/docs/validation/EXP3_historical/timing.json",
+    "sha256": "42df765c77a800f5264207ae4b050935dea05f21a6f0dbef1b06bffc22d0fcc9",
+    "reason": "Scientific documentation/provenance retained"
+  },
+  {
+    "old": "EXP1/results_summary/recomputed_statistics/friedman.csv",
+    "new": "audit_backup/internal_preparation/EXP1/results_summary/recomputed_statistics/friedman.csv",
+    "sha256": "81bd11de467ad403158fc0be0d990dd4212257cbd69405c62c74e9bc175f4979",
+    "reason": "Internal preparation or reproducible duplicate; original retained outside public tree"
+  },
+  {
+    "old": "EXP1/results_summary/recomputed_statistics/wilcoxon_holm.csv",
+    "new": "audit_backup/internal_preparation/EXP1/results_summary/recomputed_statistics/wilcoxon_holm.csv",
+    "sha256": "5afdbdc7894e5291a0e062299eb0e8140264331e561e5d170a57ddd6d48cb994",
+    "reason": "Internal preparation or reproducible duplicate; original retained outside public tree"
+  },
+  {
+    "old": "EXP2/results_summary/recomputed_statistics/primary.json",
+    "new": "audit_backup/internal_preparation/EXP2/results_summary/recomputed_statistics/primary.json",
+    "sha256": "75ab897abd93e4ebae8eaa6d9033ed432bb59a0c66d00417bcf1d73fd55e20ad",
+    "reason": "Internal preparation or reproducible duplicate; original retained outside public tree"
+  },
+  {
+    "old": "EXP4/results_summary/rebuilt_report/runs.csv",
+    "new": "audit_backup/internal_preparation/EXP4/results_summary/rebuilt_report/runs.csv",
+    "sha256": "df240115397dcecf6551f361d320a72b69d0617bdf096952c74bcb3c2b6788fe",
+    "reason": "Internal preparation or reproducible duplicate; original retained outside public tree"
+  },
+  {
+    "old": "docs/provenance/EXP3/historical_MANIFEST.json",
+    "new": "audit_backup/internal_preparation/docs/provenance/EXP3/historical_MANIFEST.json",
+    "sha256": "1259fc44bd0229b47bdbf3c25084dcb57409d0e6019be47a4cb8352eb4514123",
+    "reason": "Internal preparation or reproducible duplicate; original retained outside public tree"
+  },
+  {
+    "old": "docs/provenance/EXP3/original/source_audit.json",
+    "new": "audit_backup/internal_preparation/docs/provenance/EXP3/original/source_audit.json",
+    "sha256": "52fa36a2569a83fb8323c004c5e8fb6c1820b5ef9a0a04acad0163dd593d570b",
+    "reason": "Internal preparation or reproducible duplicate; original retained outside public tree"
+  },
+  {
+    "old": "docs/provenance/EXP3/original/originals_unchanged.json",
+    "new": "audit_backup/internal_preparation/docs/provenance/EXP3/original/originals_unchanged.json",
+    "sha256": "77b617cf628dfb093ce52a6c405d5831ada128011fe26c1b1efdc04c02f7fec0",
+    "reason": "Internal preparation or reproducible duplicate; original retained outside public tree"
+  },
+  {
+    "old": "docs/provenance/EXP3/REPOSITORY_AUDIT.md",
+    "new": "audit_backup/internal_preparation/docs/provenance/EXP3/REPOSITORY_AUDIT.md",
+    "sha256": "1b737c92cf80121c6d6fc9c853516f5d1021cb7259995d69953a6116c829ec8d",
+    "reason": "Superseded preparation narrative; limitations consolidated in public documentation"
+  },
+  {
+    "old": "docs/provenance/EXP3/VALIDATION_REPORT.md",
+    "new": "audit_backup/internal_preparation/docs/provenance/EXP3/VALIDATION_REPORT.md",
+    "sha256": "9c4e6dad95243444edc42e4a9d25e7bae1439b2fc69475977437a8346b4b42ca",
+    "reason": "Superseded preparation narrative; limitations consolidated in public documentation"
+  },
+  {
+    "old": "docs/provenance/EXP3/MISSING_FILES.md",
+    "new": "audit_backup/internal_preparation/docs/provenance/EXP3/MISSING_FILES.md",
+    "sha256": "b53b27184843553e94e04324a19c7e1dc8078e94a6df170d7809b678a1c88418",
+    "reason": "Superseded preparation narrative; limitations consolidated in public documentation"
+  }
+]

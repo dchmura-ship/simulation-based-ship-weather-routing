@@ -1,0 +1,13 @@
+{
+  "text_files_scanned": 575,
+  "findings": [
+    {
+      "path": "EXP3/results_summary/config.json",
+      "category": "workspace_alias",
+      "lines": [
+        42
+      ]
+    }
+  ],
+  "binary_metadata_scan": "security_scan.json"
+}

@@ -1,0 +1,202 @@
+{
+  "schema": 3,
+  "study": "Frozen rudder + shaft power / reference vessel / currents + directional wave resistance",
+  "data": {
+    "currents": "data/external/environment/cmems_mod_bal_phy_anfc_PT1H-i_1795154656764.nc",
+    "waves": "data/external/environment/cmems_mod_bal_wav_anfc_PT1H-i_1795154957994.nc",
+    "wind": "data/external/environment/bbd3f2bc0f51c4e6758e68bf82a17887.nc",
+    "ais_dir": "data/external/ais",
+    "exp2_prepared": "data/external/exp2_prepared"
+  },
+  "model": {
+    "mass_kg": 8000000,
+    "rho": 1025,
+    "disk_area_m2": 12,
+    "eta": 0.65,
+    "drag_n_s2_m2": 2200,
+    "max_shaft_w": 2400000,
+    "reference_speed_m_s": 6,
+    "nomoto_T_s": 90,
+    "nomoto_K_s_inv": 0.025,
+    "rudder_limit_deg": 20,
+    "max_speed_m_s": 12,
+    "hotel_kw": 30,
+    "sfoc_kg_kwh": 0.2,
+    "lhv_mj_kg": 42.7,
+    "co2_kg_kg": 3.206,
+    "wave_force": "stawave1_equivalent_sea_reference",
+    "wind_force": "not_modelled",
+    "calibrated": false,
+    "beam_m": 20,
+    "bow_waterline_m": 30,
+    "length_pp_m": 150
+  },
+  "simulation": {
+    "hold_s": 900,
+    "dt_s": 30,
+    "verification_dt_s": 15,
+    "goal_radius_m": 1000,
+    "exposure_scale_m": 2,
+    "max_horizon_s": 43200,
+    "convergence_relative": 0.03,
+    "convergence_endpoint_m": 200,
+    "solver": "compiled_dormand_prince_54",
+    "rtol": 1e-08,
+    "atol": [
+      0.0001,
+      0.0001,
+      1e-08,
+      1e-09,
+      1e-11,
+      1e-05
+    ]
+  },
+  "optimization": {
+    "population": 32,
+    "seed_fraction": 0.25,
+    "seed_sigma": 0.002,
+    "aco_evaporation": 0.2,
+    "aco_rudder_deg": [
+      -20,
+      -2,
+      -0.2,
+      -0.02,
+      0,
+      0.02,
+      0.2,
+      2,
+      20
+    ],
+    "aco_power": [
+      0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1
+    ],
+    "budget": 8192,
+    "restarts": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "budget_candidates": [
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "budget_plateau_rtol": 0.05
+  },
+  "selection": {
+    "min_points": 60,
+    "max_gap_s": 600,
+    "min_length_m": 40000,
+    "max_position_speed_m_s": 18,
+    "min_sog_knots": 3,
+    "max_sog_knots": 30,
+    "max_cases": 30,
+    "preserve_cohort": true,
+    "pilot_mmsi": [
+      218797000,
+      667002491,
+      538009203,
+      266435000,
+      304972000
+    ]
+  },
+  "analysis": {
+    "normalization": [
+      6000,
+      43200,
+      388800
+    ],
+    "hv_reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "weights": {
+      "balanced": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "fuel": [
+        0.8,
+        0.1,
+        0.1
+      ],
+      "time": [
+        0.1,
+        0.8,
+        0.1
+      ],
+      "exposure": [
+        0.1,
+        0.1,
+        0.8
+      ]
+    },
+    "bootstrap": 10000,
+    "statistics_namespace": "statistics-v2",
+    "family_size": 36
+  },
+  "monte_carlo": {
+    "scenarios": 100,
+    "levels": {
+      "zero": [
+        0,
+        0,
+        0
+      ],
+      "low": [
+        0.1,
+        0.025,
+        0.025
+      ],
+      "medium": [
+        0.25,
+        0.075,
+        0.075
+      ],
+      "high": [
+        0.5,
+        0.15,
+        0.15
+      ]
+    },
+    "namespace": "test-field-v2",
+    "interpretation": "synthetic sensitivity; not forecast errors",
+    "modes": 24
+  },
+  "pilot": {
+    "case_count": 2,
+    "restarts": [
+      101
+    ],
+    "mc_scenarios": 32,
+    "namespace": "design-v2",
+    "budget": 8192
+  },
+  "execution": {
+    "workers": 4,
+    "heartbeat_s": 15,
+    "mc_batch_size": 32
+  }
+}

@@ -1,0 +1,34 @@
+source_root,status,reason,files
+EXP1,excluded,Dependency/cache artifact: excluded,3
+EXP1,excluded,Existing rendered/binary artifact: excluded; source generators retained where located,2
+EXP1,excluded,Original local-language or machine-specific instructions/launcher superseded by English documentation,2
+EXP1,excluded,"Pilot, smoke or legacy evidence not selected as final result",29
+EXP1,excluded,Raw or AIS-derived input/trajectory: redistribution not confirmed; excluded,95
+EXP1,excluded,"Temporary, lock, cache or machine-specific execution log: excluded",5
+EXP1,excluded,Unselected supporting record or raw per-case output; see experiment limitations,361
+EXP1_STABILITY,excluded,Dependency/cache artifact: excluded,2
+EXP1_STABILITY,excluded,Original local-language or machine-specific instructions/launcher superseded by English documentation,2
+EXP1_STABILITY,excluded,Raw or AIS-derived input/trajectory: redistribution not confirmed; excluded,1
+EXP1_STABILITY,excluded,"Temporary, lock, cache or machine-specific execution log: excluded",1
+EXP1_STABILITY,excluded,Unselected supporting record or raw per-case output; see experiment limitations,58
+EXP2,excluded,Dependency/cache artifact: excluded,14
+EXP2,excluded,Existing rendered/binary artifact: excluded; source generators retained where located,110
+EXP2,excluded,Original local-language or machine-specific instructions/launcher superseded by English documentation,13
+EXP2,excluded,"Pilot, smoke or legacy evidence not selected as final result",96
+EXP2,excluded,Raw or AIS-derived input/trajectory: redistribution not confirmed; excluded,37
+EXP2,excluded,"Temporary, lock, cache or machine-specific execution log: excluded",6
+EXP2,excluded,Unselected supporting record or raw per-case output; see experiment limitations,991
+EXP3_V3,excluded,"Not selected for compact source archive: large/raw results, individual figures/trajectories, pilot, data, dependencies, caches or original local documentation; see MISSING_FILES.md",9983
+EXP4,excluded,Dependency/cache artifact: excluded,58
+EXP4,excluded,Existing rendered/binary artifact: excluded; source generators retained where located,133
+EXP4,excluded,Large detailed derived ledger: omitted from compact source distribution; restoration required for complete reanalysis,1
+EXP4,excluded,Large raw result ledger: retained at source; compact derived results included instead,32936
+EXP4,excluded,Original local-language or machine-specific instructions/launcher superseded by English documentation,9
+EXP4,excluded,"Pilot, smoke or legacy evidence not selected as final result",54
+EXP4,excluded,Raw or AIS-derived input/trajectory: redistribution not confirmed; excluded,3
+EXP4,excluded,"Temporary, lock, cache or machine-specific execution log: excluded",9
+EXP4,excluded,Unselected supporting record or raw per-case output; see experiment limitations,77
+SUPP,excluded,Large detailed derived ledger: omitted from compact source distribution; restoration required for complete reanalysis,18
+SUPP,excluded,Original local-language or machine-specific instructions/launcher superseded by English documentation,4
+SUPP,excluded,Raw or AIS-derived input/trajectory: redistribution not confirmed; excluded,1
+SUPP,excluded,Unselected supporting record or raw per-case output; see experiment limitations,5

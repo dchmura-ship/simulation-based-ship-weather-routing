@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript and this repository revision when using the software. Author names are supplied by the manuscript authors; software authorship remains subject to their confirmation."
+title: "Simulation-Based Multiobjective Optimization for Ship Weather Routing: Reproducibility Repository"
+type: software
+authors:
+  - family-names: "Chmura"
+    given-names: "Dominik"
+    affiliation: "AGH University of Krakow"
+  - family-names: "Dreżewski"
+    given-names: "Rafał"
+    affiliation: "AGH University of Krakow"
+repository-code: "https://github.com/dchmura-ship/simulation-based-ship-weather-routing"
+abstract: "Source code, experimental configurations, selected numerical results and reproducibility materials for four simulation-based multiobjective ship weather-routing experiments. Full independent computational reproduction has not been demonstrated."
+keywords:
+  - "ship weather routing"
+  - "multiobjective optimization"
+  - "simulation"
+  - "scientific reproducibility"

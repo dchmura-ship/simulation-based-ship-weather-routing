@@ -1,0 +1,625 @@
+[
+  {
+    "case_id": "dk_218797000_1770168421",
+    "comparisons": [
+      {
+        "coarse": "30",
+        "endpoint_m": 0.00563586046106912,
+        "fine": "15",
+        "passed": true,
+        "relative": 1.4666724611540654e-07
+      },
+      {
+        "coarse": "15",
+        "endpoint_m": 0.00971302663364418,
+        "fine": "7.5",
+        "passed": true,
+        "relative": 7.108546752255955e-08
+      }
+    ],
+    "index": 0,
+    "method": "random_nsga2",
+    "results": {
+      "15": {
+        "accepted_steps": 1695,
+        "chemical_energy_mj": 64878.017493576204,
+        "co2_kg": 4871.169182304574,
+        "exposure_s": 33120.66520062685,
+        "final_distance_m": 1000.0000000000005,
+        "fuel_kg": 1519.3915103882014,
+        "min_distance_m": 1000.0,
+        "reason": "arrived",
+        "rejected_steps": 491,
+        "shaft_energy_mj": 26794.419003119026,
+        "state": [
+          -49171.70736526859,
+          -9236.357703676962,
+          6.850531898530906,
+          -34.41046474039317,
+          -0.008896801624386422
+        ],
+        "success": true,
+        "time_s": 18487.60612895666,
+        "wave_screening_exceedance_fraction": 0.18183020649934656
+      },
+      "30": {
+        "accepted_steps": 1468,
+        "chemical_energy_mj": 64878.01228515488,
+        "co2_kg": 4871.168791246055,
+        "exposure_s": 33120.660342910094,
+        "final_distance_m": 1000.0000000000015,
+        "fuel_kg": 1519.3913884111212,
+        "min_distance_m": 1000.0,
+        "reason": "arrived",
+        "rejected_steps": 504,
+        "shaft_energy_mj": 26794.416865677253,
+        "state": [
+          -49171.70202005219,
+          -9236.35949017767,
+          6.850533390524951,
+          -34.410451027378585,
+          -0.008896803372424692
+        ],
+        "success": true,
+        "time_s": 18487.60419076422,
+        "wave_screening_exceedance_fraction": 0.18108958786145035
+      },
+      "7.5": {
+        "accepted_steps": 2706,
+        "chemical_energy_mj": 64878.013961983066,
+        "co2_kg": 4871.168917145614,
+        "exposure_s": 33120.66375736159,
+        "final_distance_m": 1000.000000000001,
+        "fuel_kg": 1519.3914276811022,
+        "min_distance_m": 1000.0,
+        "reason": "arrived",
+        "rejected_steps": 472,
+        "shaft_energy_mj": 26794.417553817155,
+        "state": [
+          -49171.71657741335,
+          -9236.354624833784,
+          6.850532924312332,
+          -34.41045061648795,
+          -0.008896802840247298
+        ],
+        "success": true,
+        "time_s": 18487.60481475663,
+        "wave_screening_exceedance_fraction": 0.18215473818807684
+      }
+    }
+  },
+  {
+    "case_id": "dk_218797000_1770168421",
+    "comparisons": [
+      {
+        "coarse": "30",
+        "endpoint_m": 0.061716904455936264,
+        "fine": "15",
+        "passed": true,
+        "relative": 1.1222822921399836e-06
+      },
+      {
+        "coarse": "15",
+        "endpoint_m": 0.06857903312045714,
+        "fine": "7.5",
+        "passed": true,
+        "relative": 1.2359787377342964e-06
+      }
+    ],
+    "index": 0,
+    "method": "aco",
+    "results": {
+      "15": {
+        "accepted_steps": 892,
+        "chemical_energy_mj": 35520.20757565727,
+        "co2_kg": 2666.927060598529,
+        "exposure_s": 22181.016090906007,
+        "final_distance_m": 1000.0000000000014,
+        "fuel_kg": 831.8549783526291,
+        "min_distance_m": 1000.0,
+        "reason": "arrived",
+        "rejected_steps": 58,
+        "shaft_energy_mj": 14617.370574589138,
+        "state": [
+          -48925.689022721206,
+          -9358.333785044833,
+          7.246617834857744,
+          -3.8335307029188628,
+          -7.090073761321409e-06
+        ],
+        "success": true,
+        "time_s": 11867.301191939432,
+        "wave_screening_exceedance_fraction": 0.5583785169085813
+      },
+      "30": {
+        "accepted_steps": 653,
+        "chemical_energy_mj": 35520.16771195729,
+        "co2_kg": 2666.9240675535143,
+        "exposure_s": 22181.00124615806,
+        "final_distance_m": 1000.0000000000003,
+        "fuel_kg": 831.8540447765173,
+        "min_distance_m": 1000.0,
+        "reason": "arrived",
+        "rejected_steps": 64,
+        "shaft_energy_mj": 14617.354000415962,
+        "state": [
+          -48925.740029996094,
+          -9358.299039768835,
+          7.24656266586943,
+          -3.8335277077462084,
+          -7.089779795593709e-06
+        ],
+        "success": true,
+        "time_s": 11867.293518711085,
+        "wave_screening_exceedance_fraction": 0.5577741752975374
+      },
+      "7.5": {
+        "accepted_steps": 1608,
+        "chemical_energy_mj": 35520.163673490206,
+        "co2_kg": 2666.9237643374613,
+        "exposure_s": 22180.999189109138,
+        "final_distance_m": 1000.0000000000002,
+        "fuel_kg": 831.8539501988338,
+        "min_distance_m": 1000.0,
+        "reason": "arrived",
+        "rejected_steps": 49,
+        "shaft_energy_mj": 14617.352321338336,
+        "state": [
+          -48925.7457014837,
+          -9358.295176733991,
+          7.24655706758043,
+          -3.8335274940149366,
+          -7.089749869899062e-06
+        ],
+        "success": true,
+        "time_s": 11867.292741360316,
+        "wave_screening_exceedance_fraction": 0.5582395990175036
+      }
+    }
+  },
+  {
+    "case_id": "dk_218797000_1770168421",
+    "comparisons": [
+      {
+        "coarse": "30",
+        "endpoint_m": 0.10775291745302254,
+        "fine": "15",
+        "passed": true,
+        "relative": 1.2727143564649829e-07
+      },
+      {
+        "coarse": "15",
+        "endpoint_m": 0.13292983880006118,
+        "fine": "7.5",
+        "passed": true,
+        "relative": 2.1841539523986956e-07
+      }
+    ],
+    "index": 0,
+    "method": "seeded_nsga2",
+    "results": {
+      "15": {
+        "accepted_steps": 1775,
+        "chemical_energy_mj": 56155.227849950745,
+        "co2_kg": 4216.24497627499,
+        "exposure_s": 38758.573508666246,
+        "final_distance_m": 20098.404241464257,
+        "fuel_kg": 1315.110722481282,
+        "min_distance_m": 2003.0286921556094,
+        "reason": "horizon",
+        "rejected_steps": 409,
+        "shaft_energy_mj": 23039.71362202866,
+        "state": [
+          -43892.529263904755,
+          -29488.38380703345,
+          6.910555962949031,
+          28.784857583341623,
+          -1.9865088147202293e-05
+        ],
+        "success": false,
+        "time_s": 21075.9794211488,
+        "wave_screening_exceedance_fraction": 0.14775159743499994
+      },
+      "30": {
+        "accepted_steps": 1392,
+        "chemical_energy_mj": 56155.227849950425,
+        "co2_kg": 4216.244976274966,
+        "exposure_s": 38758.57844152554,
+        "final_distance_m": 20098.372608595877,
+        "fuel_kg": 1315.1107224812745,
+        "min_distance_m": 2002.8133840291136,
+        "reason": "horizon",
+        "rejected_steps": 420,
+        "shaft_energy_mj": 23039.713622028583,
+        "state": [
+          -43892.63700338521,
+          -29488.38210539557,
+          6.910555962626101,
+          28.784860754177306,
+          -1.9865087739945535e-05
+        ],
+        "success": false,
+        "time_s": 21075.9794211488,
+        "wave_screening_exceedance_fraction": 0.1487023389775799
+      },
+      "7.5": {
+        "accepted_steps": 2997,
+        "chemical_energy_mj": 56155.22784995057,
+        "co2_kg": 4216.244976274977,
+        "exposure_s": 38758.58197413725,
+        "final_distance_m": 20098.3406938443,
+        "fuel_kg": 1315.110722481278,
+        "min_distance_m": 2002.7601879206882,
+        "reason": "horizon",
+        "rejected_steps": 352,
+        "shaft_energy_mj": 23039.71362202776,
+        "state": [
+          -43892.65909701416,
+          -29488.355281505497,
+          6.910555962938691,
+          28.784861746653753,
+          -1.986508965114238e-05
+        ],
+        "success": false,
+        "time_s": 21075.9794211488,
+        "wave_screening_exceedance_fraction": 0.1473540737360516
+      }
+    }
+  },
+  {
+    "case_id": "dk_667002491_1769928825",
+    "comparisons": [
+      {
+        "coarse": "30",
+        "endpoint_m": 0.0644600980371651,
+        "fine": "15",
+        "passed": true,
+        "relative": 4.045239981400718e-07
+      },
+      {
+        "coarse": "15",
+        "endpoint_m": 0.07268674362223677,
+        "fine": "7.5",
+        "passed": true,
+        "relative": 8.558293086021837e-08
+      }
+    ],
+    "index": 0,
+    "method": "aco",
+    "results": {
+      "15": {
+        "accepted_steps": 1157,
+        "chemical_energy_mj": 39111.363525866975,
+        "co2_kg": 2936.558113909356,
+        "exposure_s": 15311.737266978726,
+        "final_distance_m": 999.9999999999952,
+        "fuel_kg": 915.9569912381023,
+        "min_distance_m": 1000.0,
+        "reason": "arrived",
+        "rejected_steps": 152,
+        "shaft_energy_mj": 16047.483906250618,
+        "state": [
+          -56387.65254331908,
+          -18596.787949277463,
+          8.185058032992897,
+          24.278466759494794,
+          -0.00010634175274829933
+        ],
+        "success": true,
+        "time_s": 14658.064534505564,
+        "wave_screening_exceedance_fraction": 0.0
+      },
+      "30": {
+        "accepted_steps": 925,
+        "chemical_energy_mj": 39111.379347352115,
+        "co2_kg": 2936.559301817585,
+        "exposure_s": 15311.742305575806,
+        "final_distance_m": 999.9999999999934,
+        "fuel_kg": 915.9573617646865,
+        "min_distance_m": 1000.0,
+        "reason": "arrived",
+        "rejected_steps": 192,
+        "shaft_energy_mj": 16047.49047312183,
+        "state": [
+          -56387.6742483896,
+          -18596.848645192917,
+          8.185055410261286,
+          24.27846374915863,
+          -0.00010634223633866959
+        ],
+        "success": true,
+        "time_s": 14658.067954750959,
+        "wave_screening_exceedance_fraction": 0.0
+      },
+      "7.5": {
+        "accepted_steps": 2030,
+        "chemical_energy_mj": 39111.36236158854,
+        "co2_kg": 2936.5580264930404,
+        "exposure_s": 15311.73857740219,
+        "final_distance_m": 1000.0000000000001,
+        "fuel_kg": 915.9569639716284,
+        "min_distance_m": 1000.0,
+        "reason": "arrived",
+        "rejected_steps": 150,
+        "shaft_energy_mj": 16047.483423004813,
+        "state": [
+          -56387.67701875568,
+          -18596.856391338373,
+          8.185058225963152,
+          24.278463844941893,
+          -0.00010634171774637957
+        ],
+        "success": true,
+        "time_s": 14658.064282814892,
+        "wave_screening_exceedance_fraction": 0.0
+      }
+    }
+  },
+  {
+    "case_id": "dk_667002491_1769928825",
+    "comparisons": [
+      {
+        "coarse": "30",
+        "endpoint_m": 0.016385831221846926,
+        "fine": "15",
+        "passed": true,
+        "relative": 8.861285546720052e-08
+      },
+      {
+        "coarse": "15",
+        "endpoint_m": 0.029804921645331803,
+        "fine": "7.5",
+        "passed": true,
+        "relative": 1.9430854915535638e-07
+      }
+    ],
+    "index": 0,
+    "method": "seeded_nsga2",
+    "results": {
+      "15": {
+        "accepted_steps": 958,
+        "chemical_energy_mj": 41374.161140017095,
+        "co2_kg": 3106.45341018489,
+        "exposure_s": 13495.504216518195,
+        "final_distance_m": 999.9999999999984,
+        "fuel_kg": 968.9499096022738,
+        "min_distance_m": 1000.0,
+        "reason": "arrived",
+        "rejected_steps": 93,
+        "shaft_energy_mj": 17061.704747869455,
+        "state": [
+          -56486.3094565691,
+          -17722.118508022228,
+          5.182426861521288,
+          16.425443793007602,
+          -8.88331594218938e-05
+        ],
+        "success": true,
+        "time_s": 12646.454165716272,
+        "wave_screening_exceedance_fraction": 0.0
+      },
+      "30": {
+        "accepted_steps": 700,
+        "chemical_energy_mj": 41374.15950204676,
+        "co2_kg": 3106.4532872028544,
+        "exposure_s": 13495.503087913303,
+        "final_distance_m": 999.9999999999957,
+        "fuel_kg": 968.9498712423127,
+        "min_distance_m": 1000.0,
+        "reason": "arrived",
+        "rejected_steps": 112,
+        "shaft_energy_mj": 17061.7040910093,
+        "state": [
+          -56486.31827191144,
+          -17722.10469552049,
+          5.182425717833479,
+          16.425444386869838,
+          -8.883344759884843e-05
+        ],
+        "success": true,
+        "time_s": 12646.453045077857,
+        "wave_screening_exceedance_fraction": 0.0
+      },
+      "7.5": {
+        "accepted_steps": 1734,
+        "chemical_energy_mj": 41374.16473172786,
+        "co2_kg": 3106.4536798576,
+        "exposure_s": 13495.506752078056,
+        "final_distance_m": 999.9999999999992,
+        "fuel_kg": 968.9499937172801,
+        "min_distance_m": 1000.0,
+        "reason": "arrived",
+        "rejected_steps": 95,
+        "shaft_energy_mj": 17061.70618822006,
+        "state": [
+          -56486.2934225287,
+          -17722.14363257004,
+          5.182429370267685,
+          16.425442622310964,
+          -8.88325273668894e-05
+        ],
+        "success": true,
+        "time_s": 12646.45662303091,
+        "wave_screening_exceedance_fraction": 0.0
+      }
+    }
+  },
+  {
+    "case_id": "dk_667002491_1769928825",
+    "comparisons": [
+      {
+        "coarse": "30",
+        "endpoint_m": 0.027675551694150934,
+        "fine": "15",
+        "passed": true,
+        "relative": 1.5495311308014508e-07
+      },
+      {
+        "coarse": "15",
+        "endpoint_m": 0.008464366511733391,
+        "fine": "7.5",
+        "passed": true,
+        "relative": 3.273423238694646e-08
+      }
+    ],
+    "index": 1,
+    "method": "seeded_nsga2",
+    "results": {
+      "15": {
+        "accepted_steps": 956,
+        "chemical_energy_mj": 41374.14067782516,
+        "co2_kg": 3106.451873843266,
+        "exposure_s": 13495.74058472581,
+        "final_distance_m": 999.9999999999973,
+        "fuel_kg": 968.9494303940319,
+        "min_distance_m": 1000.0,
+        "reason": "arrived",
+        "rejected_steps": 93,
+        "shaft_energy_mj": 17061.68937470375,
+        "state": [
+          -56484.781070900994,
+          -17724.520868992564,
+          5.182656012835916,
+          16.4253308121001,
+          -8.875931832558218e-05
+        ],
+        "success": true,
+        "time_s": 12646.679079627032,
+        "wave_screening_exceedance_fraction": 0.0
+      },
+      "30": {
+        "accepted_steps": 701,
+        "chemical_energy_mj": 41374.14354211754,
+        "co2_kg": 3106.4520888999723,
+        "exposure_s": 13495.74267251187,
+        "final_distance_m": 1000.0000000000001,
+        "fuel_kg": 968.9494974734786,
+        "min_distance_m": 1000.0,
+        "reason": "arrived",
+        "rejected_steps": 113,
+        "shaft_energy_mj": 17061.690523344532,
+        "state": [
+          -56484.766248852065,
+          -17724.544240835177,
+          5.182658012085079,
+          16.42532976391836,
+          -8.875881557322672e-05
+        ],
+        "success": true,
+        "time_s": 12646.681039269326,
+        "wave_screening_exceedance_fraction": 0.0
+      },
+      "7.5": {
+        "accepted_steps": 1734,
+        "chemical_energy_mj": 41374.141282914905,
+        "co2_kg": 3106.451919274594,
+        "exposure_s": 13495.740989894191,
+        "final_distance_m": 999.9999999999997,
+        "fuel_kg": 968.9494445647517,
+        "min_distance_m": 1000.0,
+        "reason": "arrived",
+        "rejected_steps": 100,
+        "shaft_energy_mj": 17061.689617357057,
+        "state": [
+          -56484.7765376163,
+          -17724.52801705736,
+          5.182656435066736,
+          16.425330500319486,
+          -8.875921177403227e-05
+        ],
+        "success": true,
+        "time_s": 12646.679493606378,
+        "wave_screening_exceedance_fraction": 0.0
+      }
+    }
+  },
+  {
+    "case_id": "dk_667002491_1769928825",
+    "comparisons": [
+      {
+        "coarse": "30",
+        "endpoint_m": 0.03524768533118882,
+        "fine": "15",
+        "passed": true,
+        "relative": 4.049945889909646e-06
+      },
+      {
+        "coarse": "15",
+        "endpoint_m": 0.113635232359777,
+        "fine": "7.5",
+        "passed": true,
+        "relative": 1.0198401018383382e-06
+      }
+    ],
+    "index": 3,
+    "method": "seeded_nsga2",
+    "results": {
+      "15": {
+        "accepted_steps": 1859,
+        "chemical_energy_mj": 63853.2396691319,
+        "co2_kg": 4794.226847288919,
+        "exposure_s": 25171.35891572316,
+        "final_distance_m": 15293.642462891887,
+        "fuel_kg": 1495.3920297220584,
+        "min_distance_m": 1201.1232922984225,
+        "reason": "reverse_motion_outside_model",
+        "rejected_steps": 429,
+        "shaft_energy_mj": 26244.607273000704,
+        "state": [
+          -54259.84632360874,
+          -3277.6358129261907,
+          0.005760748774692309,
+          27.8668760345293,
+          6.978629160659525e-05
+        ],
+        "success": false,
+        "time_s": 22414.975399875795,
+        "wave_screening_exceedance_fraction": 0.0
+      },
+      "30": {
+        "accepted_steps": 1451,
+        "chemical_energy_mj": 63853.23322252905,
+        "co2_kg": 4794.226363265296,
+        "exposure_s": 25171.256973081578,
+        "final_distance_m": 15293.636415987694,
+        "fuel_kg": 1495.3918787477528,
+        "min_distance_m": 1201.0916990680644,
+        "reason": "reverse_motion_outside_model",
+        "rejected_steps": 405,
+        "shaft_energy_mj": 26244.607273000365,
+        "state": [
+          -54259.81351866259,
+          -3277.648706134833,
+          0.006281405437694162,
+          27.866868192517337,
+          6.985587144783177e-05
+        ],
+        "success": false,
+        "time_s": 22414.8848153021,
+        "wave_screening_exceedance_fraction": 0.0
+      },
+      "7.5": {
+        "accepted_steps": 3160,
+        "chemical_energy_mj": 63853.23843356777,
+        "co2_kg": 4794.226754520334,
+        "exposure_s": 25171.3332449881,
+        "final_distance_m": 15293.592723470349,
+        "fuel_kg": 1495.3920007861304,
+        "min_distance_m": 1201.2137077896261,
+        "reason": "reverse_motion_outside_model",
+        "rejected_steps": 381,
+        "shaft_energy_mj": 26244.607273000114,
+        "state": [
+          -54259.75621417809,
+          -3277.7050462746633,
+          0.0058641274181508805,
+          27.8668693067085,
+          6.980005500037898e-05
+        ],
+        "success": false,
+        "time_s": 22414.958038319543,
+        "wave_screening_exceedance_fraction": 0.0
+      }
+    }
+  }
+]

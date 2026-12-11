@@ -1,0 +1,10 @@
+{
+  "rule": "Extend all methods and both nominal design cases together by doubling. Same <=5% criterion and feasibility at both last budgets. No test MC inspected.",
+  "previous_budget": 2048,
+  "next_budget": 8192,
+  "steps": [
+    2048,
+    4096,
+    8192
+  ]
+}

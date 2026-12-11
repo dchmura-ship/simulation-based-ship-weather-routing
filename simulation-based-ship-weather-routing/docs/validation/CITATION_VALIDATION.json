@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "parser": "PyYAML 6.0.3",
+  "schema": "CFF 1.2.0 official tagged schema",
+  "schema_sha256": "694c8a112771ce8cf23c14036666c1252c24f02344a9d15a9d5da1f881d7a2d1",
+  "method": "Bounded local evaluator of every schema constraint reached by this file; not cffconvert. Unknown reached keywords fail closed.",
+  "software_authorship_confirmed": false
+}

@@ -1,0 +1,5 @@
+# Deliberately no universal environment: recorded versions differ between experiments.
+# Create a separate environment, then install EXP1/requirements.txt,
+# EXP2/requirements.txt, EXP3/requirements-lock.txt (final v3),
+# or EXP4/requirements-lock.txt. See REPRODUCIBILITY.md.
+# Standard-library validation requires no pip dependencies.

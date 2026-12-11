@@ -1,0 +1,105 @@
+{
+  "EXP1": {
+    "runs": 90,
+    "optimization_evaluations": 216000,
+    "evidence": "pelny_20261116_210153_264873\\results.csv",
+    "sha256": "d508ee9a983224e2c4fe10960d6e2f4e84e891e3408fd4a59b5a471f42c17fdf"
+  },
+  "EXP2": {
+    "runs": 600,
+    "optimization_evaluations": 360000,
+    "evidence": "runs\\full_20261117T142539658150Z\\runs.csv",
+    "sha256": "86be2942cb75e5217e0c0a3f122585840762eb4d9e132217d26f486b48ddb92a"
+  },
+  "EXP3": {
+    "runs": 900,
+    "optimization_evaluations": 7372800,
+    "evidence": "runs/full/checkpoints.sqlite (read-only original)",
+    "phases": [
+      {
+        "phase": "diagnostics",
+        "tasks": 2320,
+        "calls": 32480
+      },
+      {
+        "phase": "mc",
+        "tasks": 698621,
+        "calls": 698320
+      },
+      {
+        "phase": "optimization",
+        "tasks": 900,
+        "calls": 7372800
+      },
+      {
+        "phase": "prepare",
+        "tasks": 1,
+        "calls": 0
+      },
+      {
+        "phase": "report",
+        "tasks": 1,
+        "calls": 0
+      }
+    ]
+  },
+  "EXP4": {
+    "runs": 32460,
+    "optimization_evaluations": 389520000,
+    "evidence": "original supplementary */run_metadata.csv",
+    "stages": [
+      {
+        "stage": "ablation",
+        "runs": 240,
+        "optimization_evaluations": 2880000,
+        "sha256": "9bb66b05732c6d1a1982c865ceee8b773e8f16c7ba3d32ee7e85ecaaf6aae725"
+      },
+      {
+        "stage": "main",
+        "runs": 4320,
+        "optimization_evaluations": 51840000,
+        "sha256": "aed6ed1b73d1927a499f95fed0e37561cfa7d8afb0b543dff34fb565a6a70483"
+      },
+      {
+        "stage": "scaling",
+        "runs": 27000,
+        "optimization_evaluations": 324000000,
+        "sha256": "24a9efd8a0217a94c1586d69c2456ddba8cd032f5ee04aff3fdd7645c4617084"
+      },
+      {
+        "stage": "sensitivity_budget",
+        "runs": 180,
+        "optimization_evaluations": 2160000,
+        "sha256": "b16049c4c7aadc01a0c0582b9426bc6a3491435155fffdc613ee9cc56ff9d9f9"
+      },
+      {
+        "stage": "sensitivity_elites",
+        "runs": 180,
+        "optimization_evaluations": 2160000,
+        "sha256": "1d5a2dbd239c1635f74a9668c019ac5c0e43bfeb8f33f298d902f81cf096a2bf"
+      },
+      {
+        "stage": "sensitivity_nomoto_K_per_s",
+        "runs": 180,
+        "optimization_evaluations": 2160000,
+        "sha256": "ca20421016f1e7fc4e19d5f114a8e8655f702996d0c4daaf5f9fc218a87bfa2a"
+      },
+      {
+        "stage": "sensitivity_nomoto_T_s",
+        "runs": 180,
+        "optimization_evaluations": 2160000,
+        "sha256": "f887cc7ff47f9e658c640625009695e4351b015330895805ac51a7f7caf586eb"
+      },
+      {
+        "stage": "sensitivity_population",
+        "runs": 180,
+        "optimization_evaluations": 2160000,
+        "sha256": "4c4256630e7161e418844458a2b5646bcff752007edeb15276a598f819308c26"
+      }
+    ]
+  },
+  "total": {
+    "runs": 34050,
+    "optimization_evaluations": 397468800
+  }
+}

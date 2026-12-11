@@ -1,0 +1,3 @@
+# Keep scientific artifacts byte-identical across checkouts and platforms.
+# Historical SHA-256 identities must not depend on core.autocrlf.
+* -text

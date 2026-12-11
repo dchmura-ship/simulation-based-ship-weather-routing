@@ -1,0 +1,30 @@
+[
+  {
+    "path": "EXP1/results_summary/recomputed_statistics/friedman.csv",
+    "byte_identical": true
+  },
+  {
+    "path": "EXP1/results_summary/recomputed_statistics/wilcoxon_holm.csv",
+    "byte_identical": true
+  },
+  {
+    "path": "EXP2/results_summary/recomputed_statistics/primary.json",
+    "byte_identical": true
+  },
+  {
+    "path": "EXP4/results_summary/rebuilt_report/descriptive_statistics.csv",
+    "byte_identical": true
+  },
+  {
+    "path": "EXP4/results_summary/rebuilt_report/ship_bootstrap_ci.csv",
+    "byte_identical": true
+  },
+  {
+    "path": "EXP4/results_summary/rebuilt_report/paired_ship_hv_tests_holm.csv",
+    "byte_identical": true
+  },
+  {
+    "path": "EXP4/results_summary/rebuilt_report/case_summary.csv",
+    "byte_identical": true
+  }
+]

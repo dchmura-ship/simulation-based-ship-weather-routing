@@ -1,0 +1,44 @@
+[
+  {
+    "script": "tools/verify_counts.py",
+    "exit_code": 0,
+    "seconds": 0.375,
+    "stdout": "{\n  \"experiments\": {\n    \"EXP1\": [\n      90,\n      216000\n    ],\n    \"EXP2\": [\n      600,\n      360000\n    ],\n    \"EXP3\": [\n      900,\n      7372800\n    ],\n    \"EXP4\": [\n      32460,\n      389520000\n    ]\n  },\n  \"total\": [\n    34050,\n    397468800\n  ],\n  \"columns\": [\n    \"runs\",\n    \"optimization_stage_evaluations\"\n  ],\n  \"scope\": \"Saved evidence only; no simulation or optimization\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "script": "EXP1/analysis/reproduce_statistics.py",
+    "exit_code": 0,
+    "seconds": 3.593,
+    "stdout": "Original EXP1 statistical function reproduced both saved tables (tolerance 1e-12).\n",
+    "stderr": ""
+  },
+  {
+    "script": "EXP2/analysis/reproduce_statistics.py",
+    "exit_code": 0,
+    "seconds": 0.938,
+    "stdout": "Original EXP2 primary statistics reproduced (tolerance 1e-12).\n",
+    "stderr": ""
+  },
+  {
+    "script": "EXP3/analysis/check_saved_statistics.py",
+    "exit_code": 0,
+    "seconds": 1.14,
+    "stdout": "Saved arrival-success comparison reproduced; all 36 original Holm adjustments verified. No simulations.\n",
+    "stderr": ""
+  },
+  {
+    "script": "EXP4/tests/check_indicators.py",
+    "exit_code": 0,
+    "seconds": 0.875,
+    "stdout": "Original EXP4 HV/IGD+ small indicator unit checks passed; no optimization or simulation.\n",
+    "stderr": ""
+  },
+  {
+    "script": "EXP4/visualization/rebuild_saved_report.py",
+    "exit_code": 0,
+    "seconds": 7.079,
+    "stdout": "DONE: <test-copy>\\EXP4\\results_summary\\rebuilt_report\\report.html\n32460 results; 13 figures in PNG/PDF; no optimization rerun.\nAll report files: <test-copy>\\EXP4\\results_summary\\rebuilt_report\\Exp4_Report_EN.zip\n",
+    "stderr": ""
+  }
+]
