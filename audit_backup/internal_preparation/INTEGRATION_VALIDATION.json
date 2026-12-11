@@ -1,8 +1,0 @@
-{
-  "update": "Replaced historical EXP3 with final compact controlspace v3",
-  "EXP1_EXP2_EXP4_files_unchanged": 511,
-  "EXP3_configuration_budget": 8192,
-  "optimization_runs_all_experiments": 34050,
-  "optimization_evaluations_all_experiments": 397468800,
-  "no_large_raw_ledgers_added": true
-}
