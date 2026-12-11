@@ -1,0 +1,202 @@
+{
+  "analysis": {
+    "bootstrap": 10000,
+    "family_size": 36,
+    "hv_reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "normalization": [
+      6000,
+      43200,
+      388800
+    ],
+    "statistics_namespace": "statistics-v2",
+    "weights": {
+      "balanced": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "exposure": [
+        0.1,
+        0.1,
+        0.8
+      ],
+      "fuel": [
+        0.8,
+        0.1,
+        0.1
+      ],
+      "time": [
+        0.1,
+        0.8,
+        0.1
+      ]
+    }
+  },
+  "data": {
+    "ais_dir": "external/desktop/2 praca publikacja/AIS DANISH DK",
+    "currents": "external/desktop/2 praca publikacja/Dane ERA5 CEMES/CEMES/cmems_mod_bal_phy_anfc_PT1H-i_1795154656764.nc",
+    "exp2_prepared": "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/prepared",
+    "waves": "external/desktop/2 praca publikacja/Dane ERA5 CEMES/CEMES - 2/cmems_mod_bal_wav_anfc_PT1H-i_1795154957994.nc",
+    "wind": "external/desktop/2 praca publikacja/Dane ERA5 CEMES/ERA5/bbd3f2bc0f51c4e6758e68bf82a17887.nc"
+  },
+  "execution": {
+    "heartbeat_s": 15,
+    "mc_batch_size": 32,
+    "workers": 4
+  },
+  "model": {
+    "beam_m": 20,
+    "bow_waterline_m": 30,
+    "calibrated": false,
+    "co2_kg_kg": 3.206,
+    "disk_area_m2": 12,
+    "drag_n_s2_m2": 2200,
+    "eta": 0.65,
+    "hotel_kw": 30,
+    "length_pp_m": 150,
+    "lhv_mj_kg": 42.7,
+    "mass_kg": 8000000,
+    "max_shaft_w": 2400000,
+    "max_speed_m_s": 12,
+    "nomoto_K_s_inv": 0.025,
+    "nomoto_T_s": 90,
+    "reference_speed_m_s": 6,
+    "rho": 1025,
+    "rudder_limit_deg": 20,
+    "sfoc_kg_kwh": 0.2,
+    "wave_force": "stawave1_equivalent_sea_reference",
+    "wind_force": "not_modelled"
+  },
+  "monte_carlo": {
+    "interpretation": "synthetic sensitivity; not forecast errors",
+    "levels": {
+      "high": [
+        0.5,
+        0.15,
+        0.15
+      ],
+      "low": [
+        0.1,
+        0.025,
+        0.025
+      ],
+      "medium": [
+        0.25,
+        0.075,
+        0.075
+      ],
+      "zero": [
+        0,
+        0,
+        0
+      ]
+    },
+    "modes": 24,
+    "namespace": "test-field-v2",
+    "scenarios": 100
+  },
+  "optimization": {
+    "aco_evaporation": 0.2,
+    "aco_power": [
+      0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1
+    ],
+    "aco_rudder_deg": [
+      -20,
+      -2,
+      -0.2,
+      -0.02,
+      0,
+      0.02,
+      0.2,
+      2,
+      20
+    ],
+    "budget": 8192,
+    "budget_candidates": [
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "budget_plateau_rtol": 0.05,
+    "population": 32,
+    "restarts": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "seed_fraction": 0.25,
+    "seed_sigma": 0.002
+  },
+  "pilot": {
+    "budget": 8192,
+    "case_count": 2,
+    "mc_scenarios": 32,
+    "namespace": "design-v2",
+    "restarts": [
+      101
+    ]
+  },
+  "schema": 3,
+  "selection": {
+    "max_cases": 30,
+    "max_gap_s": 600,
+    "max_position_speed_m_s": 18,
+    "max_sog_knots": 30,
+    "min_length_m": 40000,
+    "min_points": 60,
+    "min_sog_knots": 3,
+    "pilot_mmsi": [
+      218797000,
+      667002491,
+      538009203,
+      266435000,
+      304972000
+    ],
+    "preserve_cohort": true
+  },
+  "simulation": {
+    "atol": [
+      0.0001,
+      0.0001,
+      1e-08,
+      1e-09,
+      1e-11,
+      1e-05
+    ],
+    "convergence_endpoint_m": 200,
+    "convergence_relative": 0.03,
+    "dt_s": 30,
+    "exposure_scale_m": 2,
+    "goal_radius_m": 1000,
+    "hold_s": 900,
+    "max_horizon_s": 43200,
+    "rtol": 1e-08,
+    "solver": "compiled_dormand_prince_54",
+    "verification_dt_s": 15
+  },
+  "study": "Frozen rudder + shaft power / reference vessel / currents + directional wave resistance"
+}

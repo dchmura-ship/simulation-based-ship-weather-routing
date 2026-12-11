@@ -1,0 +1,30 @@
+{
+  "complete": true,
+  "jobs": 54,
+  "actual_simulator_calls": 11520,
+  "case_ids": [
+    "dk_538010142_1770176017",
+    "dk_215375000_1770212492",
+    "dk_209239000_1770118971"
+  ],
+  "design": {
+    "enabled": true,
+    "case_count": 3,
+    "population_sizes": [
+      20,
+      40,
+      80
+    ],
+    "fixed_budget": 240,
+    "budget_levels": [
+      80,
+      160,
+      320
+    ],
+    "fixed_population": 40,
+    "repeats": 3,
+    "seed_base": 90210
+  },
+  "independent_from_main_comparison": true,
+  "note": "Repeated unseeded optimization of identical cases; fixed budget when changing population, fixed population when changing budget. Process RSS includes environment and allocator retention. Graph scaling is the main 2x2 grid experiment; do not infer asymptotic exponents from three levels."
+}

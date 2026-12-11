@@ -1,0 +1,262 @@
+{
+  "exp2_graph_delta_max": {
+    "exposure_delta_s": 0.0,
+    "fuel_delta_kg": 0.0,
+    "time_delta_s": 0.0,
+    "vertex_hausdorff_m": 0.0
+  },
+  "exp2_graph_pairs": 120,
+  "files": {
+    "external/desktop/2 praca publikacja/2 publikacja/3 eksperyment 2 publikacja/codex po zmianach wyszedł dodany do pracy/aco-nsga2/aco_convergence_history.csv": {
+      "bytes": 3744,
+      "sha256": "9d0a047d3a27441414ce99019ef7bfab8d7ffc3b99d8f37d984390c47c2c4f85"
+    },
+    "external/desktop/2 praca publikacja/2 publikacja/3 eksperyment 2 publikacja/codex po zmianach wyszedł dodany do pracy/aco-nsga2/best_controls.csv": {
+      "bytes": 2491,
+      "sha256": "e24fcd4c9aac2e8a5ac582325086254a8b086fbae8cdcc5fecab969b6fabe2d6"
+    },
+    "external/desktop/2 praca publikacja/2 publikacja/3 eksperyment 2 publikacja/codex po zmianach wyszedł dodany do pracy/aco-nsga2/best_method_per_metric.csv": {
+      "bytes": 871,
+      "sha256": "36e2d8398fad2817cfb823b1085caaee4ae960e861cfc5a612926455d995e5e3"
+    },
+    "external/desktop/2 praca publikacja/2 publikacja/3 eksperyment 2 publikacja/codex po zmianach wyszedł dodany do pracy/aco-nsga2/best_solution_summary.csv": {
+      "bytes": 261,
+      "sha256": "c0b765ce5af59f5dc2f52c800c8e8b4955fb3a234fa40b54320314f5f10db9e0"
+    },
+    "external/desktop/2 praca publikacja/2 publikacja/3 eksperyment 2 publikacja/codex po zmianach wyszedł dodany do pracy/aco-nsga2/best_trajectory.csv": {
+      "bytes": 583,
+      "sha256": "8e018dd71b2bf5c4861baa99ed7e8b8261b7bdbdf01b114d54b76f16692f8284"
+    },
+    "external/desktop/2 praca publikacja/2 publikacja/3 eksperyment 2 publikacja/codex po zmianach wyszedł dodany do pracy/aco-nsga2/complexity_empirical.csv": {
+      "bytes": 588,
+      "sha256": "159017247dfd4daa8fd3f16483743460c8dcee0351d4c0c193843842a31dbd1f"
+    },
+    "external/desktop/2 praca publikacja/2 publikacja/3 eksperyment 2 publikacja/codex po zmianach wyszedł dodany do pracy/aco-nsga2/complexity_theoretical.csv": {
+      "bytes": 427,
+      "sha256": "acbe992a06f1e52a1c1ed7a5c772bac7f3e637f9dc488b2764a1d0f79e4687d5"
+    },
+    "external/desktop/2 praca publikacja/2 publikacja/3 eksperyment 2 publikacja/codex po zmianach wyszedł dodany do pracy/aco-nsga2/controls_aco.csv": {
+      "bytes": 1539,
+      "sha256": "0b923c6b03d2830cbda5f61f5b12912b30368576f591cca2b2cc09cfaedf8469"
+    },
+    "external/desktop/2 praca publikacja/2 publikacja/3 eksperyment 2 publikacja/codex po zmianach wyszedł dodany do pracy/aco-nsga2/controls_all_methods.csv": {
+      "bytes": 6796,
+      "sha256": "f3a2429624c0a66c445fe8f518ff1dbe645444150900e88a264ce01a2caae935"
+    },
+    "external/desktop/2 praca publikacja/2 publikacja/3 eksperyment 2 publikacja/codex po zmianach wyszedł dodany do pracy/aco-nsga2/controls_nsga_ii.csv": {
+      "bytes": 2491,
+      "sha256": "e24fcd4c9aac2e8a5ac582325086254a8b086fbae8cdcc5fecab969b6fabe2d6"
+    },
+    "external/desktop/2 praca publikacja/2 publikacja/3 eksperyment 2 publikacja/codex po zmianach wyszedł dodany do pracy/aco-nsga2/controls_seeded_nsga_ii.csv": {
+      "bytes": 2818,
+      "sha256": "9f9c3d11b44b515fab715003782f7044b9dd353e5047d1522e8d0029d544b1c7"
+    },
+    "external/desktop/2 praca publikacja/2 publikacja/3 eksperyment 2 publikacja/codex po zmianach wyszedł dodany do pracy/aco-nsga2/deterministic_solution_summary.csv": {
+      "bytes": 573,
+      "sha256": "388fe82eed869a06dff8c8d1f26d2002b2a5124932534b33d96784f5144a0cf9"
+    },
+    "external/desktop/2 praca publikacja/2 publikacja/3 eksperyment 2 publikacja/codex po zmianach wyszedł dodany do pracy/aco-nsga2/method_ranking.csv": {
+      "bytes": 1811,
+      "sha256": "b16cfa15cf5429fb05e58d442f9ed657930dba7012a38c2ada0908d0d584378e"
+    },
+    "external/desktop/2 praca publikacja/2 publikacja/3 eksperyment 2 publikacja/codex po zmianach wyszedł dodany do pracy/aco-nsga2/methodological_notes.csv": {
+      "bytes": 305,
+      "sha256": "9902829f6568597ec7596e600e0d643330a298c5fad033e0c3e91f8bf6b533f6"
+    },
+    "external/desktop/2 praca publikacja/2 publikacja/3 eksperyment 2 publikacja/codex po zmianach wyszedł dodany do pracy/aco-nsga2/monte_carlo_all_samples.csv": {
+      "bytes": 53445,
+      "sha256": "9b97210d9c2376f57ed95f105a372030165fe1d17186ba16638820d4f2fe548d"
+    },
+    "external/desktop/2 praca publikacja/2 publikacja/3 eksperyment 2 publikacja/codex po zmianach wyszedł dodany do pracy/aco-nsga2/nsga2_convergence_history.csv": {
+      "bytes": 3460,
+      "sha256": "70613a1de49b6bfae689290adf96f94ca6c1baba40a88ba8e04e087a0082bd2c"
+    },
+    "external/desktop/2 praca publikacja/2 publikacja/3 eksperyment 2 publikacja/codex po zmianach wyszedł dodany do pracy/aco-nsga2/robustness_results_summary.csv": {
+      "bytes": 1211,
+      "sha256": "7e953d96f028f07af62274e4b99b1a293441b46b27c26ac427723bd7f73d0f4c"
+    },
+    "external/desktop/2 praca publikacja/2 publikacja/3 eksperyment 2 publikacja/codex po zmianach wyszedł dodany do pracy/aco-nsga2/seeded_nsga2_convergence_history.csv": {
+      "bytes": 3503,
+      "sha256": "c1c632a51699e0065bf5766cae015c8dc4d457aac9fbef67965b815b8137f1d4"
+    },
+    "external/desktop/2 praca publikacja/2 publikacja/3 eksperyment 2 publikacja/codex po zmianach wyszedł dodany do pracy/aco-nsga2/statistical_tests_global.csv": {
+      "bytes": 1460,
+      "sha256": "3019421b1240c6f6d1b70f2665a756d0329ef32f498fd33c3f12fa93168a2e04"
+    },
+    "external/desktop/2 praca publikacja/2 publikacja/3 eksperyment 2 publikacja/codex po zmianach wyszedł dodany do pracy/aco-nsga2/statistical_tests_pairwise.csv": {
+      "bytes": 6842,
+      "sha256": "14060301b5058dde70848137b911361b5c246a5def7dd3785586bbcc0385b1a3"
+    },
+    "external/desktop/2 praca publikacja/2 publikacja/3 eksperyment 2 publikacja/codex po zmianach wyszedł dodany do pracy/aco-nsga2/trajectories_all_methods.csv": {
+      "bytes": 3331,
+      "sha256": "9ec82dd57b61533fb7799ac194a5e315b755e111560dbe9368e0dfdaa6c7118f"
+    },
+    "external/desktop/2 praca publikacja/2 publikacja/3 eksperyment 2 publikacja/codex po zmianach wyszedł dodany do pracy/aco-nsga2/trajectory_aco.csv": {
+      "bytes": 2198,
+      "sha256": "9d667d5d5d3449be0e00af3549f0b095ffa80c289f371714ae6bf6322270d869"
+    },
+    "external/desktop/2 praca publikacja/2 publikacja/3 eksperyment 2 publikacja/codex po zmianach wyszedł dodany do pracy/aco-nsga2/trajectory_nsga_ii.csv": {
+      "bytes": 583,
+      "sha256": "8e018dd71b2bf5c4861baa99ed7e8b8261b7bdbdf01b114d54b76f16692f8284"
+    },
+    "external/desktop/2 praca publikacja/2 publikacja/3 eksperyment 2 publikacja/codex po zmianach wyszedł dodany do pracy/aco-nsga2/trajectory_seeded_nsga_ii.csv": {
+      "bytes": 614,
+      "sha256": "4c2cc5a43d414bfa50ae791549966e50b2f19fa1293c9a4786b52d2725adda9a"
+    },
+    "external/desktop/2 praca publikacja/2 publikacja/3 eksperyment 2 publikacja/codex po zmianach wyszedł dodany do pracy/aco-nsga2/winner_summary.csv": {
+      "bytes": 339,
+      "sha256": "fb75d2e1fcae90af2e2556de99a977cbb4aa9aa19c8c3637a9fba73cf2345319"
+    },
+    "external/desktop/2 praca publikacja/2 publikacja/3 eksperyment 2 publikacja/codex po zmianach wyszedł dodany do pracy/test33.py": {
+      "bytes": 55041,
+      "sha256": "b774a23059cfaafa888063a2697d6696d779e4b7a1bf76bd48260a7324bf4eea"
+    },
+    "external/desktop/2 praca publikacja/APOR-D-26-01326-reviews.pdf": {
+      "bytes": 34001,
+      "sha256": "97a31c390c165ca1f3c7198a57788af00068ff9683aa8e1c3fd08c9887bfe062"
+    },
+    "external/desktop/2 praca publikacja/Multi_Objective_Optimal_Control_Approach_to_Simulation_Based_Ship_Weather_Routing-261.pdf": {
+      "bytes": 10221492,
+      "sha256": "2342e169c39cc74486d6cbdbed85e7111590e3d3c88e95b8acb0a4a269cdf133"
+    },
+    "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/ANALYSIS_PLAN.md": {
+      "bytes": 4942,
+      "sha256": "f75c29ded607f88ae33e5e7da0967660b47810c85b874f88fb2d30794749845c"
+    },
+    "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/COMPLEXITY.md": {
+      "bytes": 5215,
+      "sha256": "88bc5409220e9a25842236b4e41b1f39b157168bc0ad3cd09f3013b76905bdfc"
+    },
+    "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/MODEL.md": {
+      "bytes": 4625,
+      "sha256": "06e330826007d0c1afb348dadcdbe1a345815d5e8d224a31bdba66fe2c06e8d8"
+    },
+    "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/README.md": {
+      "bytes": 6020,
+      "sha256": "fe110077da84d39a47a1d1e9f51461d82e9986348391134b52d889c1c120086e"
+    },
+    "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/REVIEWER_MAP.md": {
+      "bytes": 4437,
+      "sha256": "7819fee8688f1268d84d3322e8f54ff183e9f0467c0ed9a189cc4d40ca236d4d"
+    },
+    "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/SPRAWDZENIE.md": {
+      "bytes": 1350,
+      "sha256": "64db471134633ed9a707e5b9cab7a5e9af18cc3a33bdbe0ac15f6ed218f051a0"
+    },
+    "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/runs/full_20261117T142539658150Z/case_effects_all_metrics.csv": {
+      "bytes": 8430,
+      "sha256": "f6cd52ffeba53e583c5ade2806fed6ba2eba6d677b9c000b028c29d1eb6661b2"
+    },
+    "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/runs/full_20261117T142539658150Z/convergence_all_runs.csv": {
+      "bytes": 1186593,
+      "sha256": "79648c66132697ba7e0fec0eea9825f1c64e284a4b38f06fa28825d4dafa1e70"
+    },
+    "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/runs/full_20261117T142539658150Z/convergence_case_means.csv": {
+      "bytes": 71313,
+      "sha256": "9719076586822cd36358bc564a09a14a4a457825889ee7e164116f5acfef812d"
+    },
+    "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/runs/full_20261117T142539658150Z/descriptive_all_metrics.csv": {
+      "bytes": 163243,
+      "sha256": "86727e5e3ae92239a7d50eb0dd2a020c755c445d53ec399a6cf6d0c46ceedc82"
+    },
+    "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/runs/full_20261117T142539658150Z/descriptive_summary.csv": {
+      "bytes": 224,
+      "sha256": "aec6ff6af20d6819334b8a77624752b428f1fbefb94e13fca2430717f3a981a5"
+    },
+    "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/runs/full_20261117T142539658150Z/effects_by_variability.csv": {
+      "bytes": 2046,
+      "sha256": "39ac75a22912614d5f6673c22cef0fd6218ba9b98114afcb762a129e1db34d70"
+    },
+    "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/runs/full_20261117T142539658150Z/evaluation_failure_counts.csv": {
+      "bytes": 64393,
+      "sha256": "bcfecf6bb8ea0e5c62b9fc3a7bf8bb77b4ff90a802e7bbb4551380c53237c8d5"
+    },
+    "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/runs/full_20261117T142539658150Z/graph_paired_differences.csv": {
+      "bytes": 7187,
+      "sha256": "b59c43ecc3972691bcd64cf54d9da68176fcb99a798eed2438509f681bcbe081"
+    },
+    "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/runs/full_20261117T142539658150Z/graph_resolution_sensitivity.csv": {
+      "bytes": 27743,
+      "sha256": "259ed1e4b7a37b32013c6e2029945782faf4fa6ef6903928be74e634a2bd1146"
+    },
+    "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/runs/full_20261117T142539658150Z/graphs.csv": {
+      "bytes": 52782,
+      "sha256": "a827952cc43dc3220cfe35243796bc5ddc1e7035e7574c3db614f50876ed10f5"
+    },
+    "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/runs/full_20261117T142539658150Z/method_case_means.csv": {
+      "bytes": 15625,
+      "sha256": "15258244e087ab81297d083b95fdc77e11c3e124cdbd8260f5ca2ba25457dc5c"
+    },
+    "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/runs/full_20261117T142539658150Z/paired_all_metrics.csv": {
+      "bytes": 84817,
+      "sha256": "7e739c8b9d5961a68a5f5e17b89b7c5cbb0d3dbc69cdecd2d970311465ad4929"
+    },
+    "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/runs/full_20261117T142539658150Z/paired_case_effects.csv": {
+      "bytes": 4286,
+      "sha256": "cff5f60ec53b6e3f272edd01ce6c22a69b1b7b044e998e2d934c8355812fcb3f"
+    },
+    "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/runs/full_20261117T142539658150Z/paired_restarts.csv": {
+      "bytes": 46046,
+      "sha256": "180de8dc6d0a8ee8cf4ccc1fa892c88c121b89d5e49071c973ab59082f5158b0"
+    },
+    "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/runs/full_20261117T142539658150Z/resources.csv": {
+      "bytes": 201126,
+      "sha256": "6dcbbd7384b540a61eef3690be2d2f9033814f6802bcec5965961771b74c3448"
+    },
+    "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/runs/full_20261117T142539658150Z/runs.csv": {
+      "bytes": 138232,
+      "sha256": "86be2942cb75e5217e0c0a3f122585840762eb4d9e132217d26f486b48ddb92a"
+    },
+    "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/runs/full_20261117T142539658150Z/runs_extended.csv": {
+      "bytes": 205921,
+      "sha256": "5c4b9023728800c00619b85748e0bbd089d4daa1a4340547d1a92331a8b9bb06"
+    },
+    "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/runs/full_20261117T142539658150Z/scaling_descriptive.csv": {
+      "bytes": 6321,
+      "sha256": "f02d889fafce2f88493b9f7c15f724392b6af2a8be4d5fa16b52bb6adeccc84c"
+    },
+    "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/runs/full_20261117T142539658150Z/scaling_measurements.csv": {
+      "bytes": 7781,
+      "sha256": "28fa1817ec16b76b094c437c63ecc5ee47e02a0d5482337abb50973af06e7c7f"
+    },
+    "external/codex/2026-11-17/files-pasted-by-the-user-instrukcja/outputs/exp2_baltic_v2/runs/full_20261117T142539658150Z/seed_available_case_effects.csv": {
+      "bytes": 3139,
+      "sha256": "748c0bf269cd9dc44e0d9de3e1ac937af901d2f768d0ece4eb7b8e145efdcb52"
+    },
+    "external/codex/2026-11-19/z/outputs/exp3_baltic_v1/ANALYSIS_PLAN.md": {
+      "bytes": 8365,
+      "sha256": "a003b3650ce17558451f907c844da29b9af2e3de2fbf881429ecef76603867a8"
+    },
+    "external/codex/2026-11-19/z/outputs/exp3_baltic_v1/MODEL.md": {
+      "bytes": 7860,
+      "sha256": "d72c574664dac11a759a20a13ca379b3579f7ab5e65df0a8d529f51cb7eb717b"
+    },
+    "external/codex/2026-11-19/z/outputs/exp3_baltic_v1/config.json": {
+      "bytes": 6301,
+      "sha256": "87f61cd4a7be44c3eb4e9e31e069ab69530135ae785cf8ba893e709339af9fa8"
+    },
+    "external/codex/2026-11-19/z/outputs/exp3_baltic_v1/exp3core.py": {
+      "bytes": 6548,
+      "sha256": "26eedb31c6ea398c5433e80349ae1281917d6384c0f2f1272087ddab7d0fdda5"
+    }
+  },
+  "old_code_findings": {
+    "DT": 1800,
+    "article_code_identical": false,
+    "clip_speed": [
+      0.5,
+      11
+    ],
+    "cost_after_arrival": "break at start of next step; full crossing step charged",
+    "environment_index": "step index, not UTC",
+    "feedback": true,
+    "objectives_actual": [
+      "fuel",
+      "time",
+      "risk",
+      "co2",
+      "min_distance"
+    ],
+    "radius_m": 10000
+  }
+}

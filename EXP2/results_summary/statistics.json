@@ -1,0 +1,60 @@
+{
+  "primary": {
+    "success": {
+      "n_cases": 30,
+      "mean_difference": 0.0,
+      "median_difference": 0.0,
+      "paired_standardized_mean_difference": null,
+      "positive_cases": 0,
+      "negative_cases": 0,
+      "zero_cases": 30,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "p_value": 1.0,
+      "test": "two-sided paired sign-flip; symmetry/exchangeability assumption",
+      "bootstrap": "resample vessels within fixed variability strata after within-case restart averaging",
+      "p_holm": 1.0
+    },
+    "hv": {
+      "n_cases": 30,
+      "mean_difference": -0.000893710711659333,
+      "median_difference": -6.930759796365261e-05,
+      "paired_standardized_mean_difference": -0.11615438542859123,
+      "positive_cases": 15,
+      "negative_cases": 15,
+      "zero_cases": 0,
+      "ci95": [
+        -0.003437259476099353,
+        0.0016732919977143254
+      ],
+      "p_value": 0.5314468553144686,
+      "test": "two-sided paired sign-flip; symmetry/exchangeability assumption",
+      "bootstrap": "resample vessels within fixed variability strata after within-case restart averaging",
+      "p_holm": 1.0
+    },
+    "fuel_common_feasible": {
+      "n_cases": 30,
+      "mean_difference": -76.9052545387638,
+      "median_difference": -81.17412637871952,
+      "paired_standardized_mean_difference": -3.511781278149569,
+      "positive_cases": 0,
+      "negative_cases": 30,
+      "zero_cases": 0,
+      "ci95": [
+        -83.83671132248936,
+        -69.74592145216178
+      ],
+      "p_value": 9.999000099990002e-05,
+      "test": "two-sided paired sign-flip; symmetry/exchangeability assumption",
+      "bootstrap": "resample vessels within fixed variability strata after within-case restart averaging",
+      "p_holm": 0.00029997000299970003
+    }
+  },
+  "direction": "seeded minus random",
+  "unit": "one independent vessel/case; restart means within case",
+  "fuel_common_subset_pairs": 300,
+  "total_pairs": 300,
+  "pilot_exploratory": false
+}

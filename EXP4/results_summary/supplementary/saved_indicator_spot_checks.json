@@ -1,0 +1,17 @@
+{
+  "nonempty_checkpoints_compared": 61,
+  "stages": [
+    "ablation",
+    "main",
+    "scaling",
+    "sensitivity_budget",
+    "sensitivity_elites",
+    "sensitivity_nomoto_K_per_s",
+    "sensitivity_nomoto_T_s",
+    "sensitivity_population"
+  ],
+  "maximum_absolute_IGD_plus_error_against_brute_force": 0.0,
+  "tolerance": 1e-12,
+  "selection": "first three nonempty final-front tasks per stage in deterministic shard 0; first/middle/final saved checkpoints when nonempty",
+  "optimizer_or_simulator_calls": 0
+}

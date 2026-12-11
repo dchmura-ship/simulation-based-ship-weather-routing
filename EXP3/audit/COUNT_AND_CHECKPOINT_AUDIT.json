@@ -1,0 +1,69 @@
+{
+  "phases": [
+    {
+      "phase": "diagnostics",
+      "tasks": 2320,
+      "calls": 32480,
+      "seconds": 643.7946680000459,
+      "cpu_seconds": 643.0
+    },
+    {
+      "phase": "mc",
+      "tasks": 698621,
+      "calls": 698320,
+      "seconds": 6347.794941001339,
+      "cpu_seconds": 23237.90625
+    },
+    {
+      "phase": "optimization",
+      "tasks": 900,
+      "calls": 7372800,
+      "seconds": 68419.22728520016,
+      "cpu_seconds": 236855.28125
+    },
+    {
+      "phase": "prepare",
+      "tasks": 1,
+      "calls": 0,
+      "seconds": 9.919110499991802,
+      "cpu_seconds": 9.8125
+    },
+    {
+      "phase": "report",
+      "tasks": 1,
+      "calls": 0,
+      "seconds": 1575.7333589000045,
+      "cpu_seconds": 1548.4375
+    }
+  ],
+  "fingerprint": "0cd926ab5bff1a69cbbe290e9835878fcfbb4067891b97eaa02f8a92ae73baef",
+  "optimization_runs": 900,
+  "optimization_evaluations": 7372800,
+  "all_recorded_simulator_calls": 8103600,
+  "configuration_matches_saved_run": true,
+  "source_hash_mismatches": [],
+  "cases": 30,
+  "methods": {
+    "random_nsga2": 300,
+    "aco": 300,
+    "seeded_nsga2": 300
+  },
+  "restarts": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "checkpoint_payloads_verified": 701843,
+  "checkpoint_payload_hash_errors": [],
+  "checkpoint_records_redacted": 3220,
+  "export_sqlite_integrity": "ok",
+  "original_checkpoint_sha256": "3eb9093697c36109de363ea26072f5d95775041df841c2e943df3beec569772d",
+  "export_checkpoint_sha256": "1fda25b7f5f3d1f2ac30371fe76a5a598280ab3a9649833e0c5332d76db177e9"
+}

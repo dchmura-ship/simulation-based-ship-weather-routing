@@ -1,0 +1,4 @@
+configuration_id,stage,scenario,D,population,budget,extra_json,method,n_total_runs,n_feasible_runs,n_total_cases,n_total_vessels,sum_worker_seconds,mean_worker_seconds,median_worker_seconds,sum_simulator_seconds,sum_model_seconds,sum_callback_seconds,sum_graph_seconds,max_recorded_process_peak_ram_mb,successful_run_fraction
+56a1095b238d99ceef7d,sensitivity_budget,full,80,80,6000,{},MOEDA,60,15,12,7,1475.9460229000542,24.599100381667572,24.790012300014496,1457.876311101485,12.939938199880999,0.6668913015164435,0.0,535.81640625,0.25
+71405ec47055e4b2c4a5,sensitivity_budget,full,80,80,18000,{},MOEDA,60,15,12,7,4488.841340200161,74.81402233666934,73.64264550001826,4436.486868095235,39.78083040646743,2.511273297481239,0.0,535.81640625,0.25
+e360411f3100aa79976c,sensitivity_budget,full,80,80,12000,{},MOEDA,60,15,12,7,2934.509341800236,48.908489030003935,48.79687734998879,2899.8607271991787,25.94708739791531,1.4522252002498135,0.0,535.81640625,0.25

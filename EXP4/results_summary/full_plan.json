@@ -1,0 +1,179 @@
+{
+  "mode": "full",
+  "workers": 6,
+  "tasks": 32460,
+  "evaluations": 389520000,
+  "run_hash": "2d0b83f090a81614ed21577b50d6533007bdb1aa957fd0056f5307397c7fbde4",
+  "config": {
+    "name": "exp4_ais_v2",
+    "output_dir": "results",
+    "source_root": "<external>/2 praca publikacja",
+    "seed": 20261121,
+    "ais": {
+      "chunksize": 250000,
+      "timezone": "UTC",
+      "time_format": "%d/%m/%Y %H:%M:%S",
+      "bbox": [
+        14.05,
+        19.95,
+        53.05,
+        56.95
+      ],
+      "start": "2026-02-01T00:00:00Z",
+      "end": "2026-02-08T00:00:00Z",
+      "min_sog_kn": 3,
+      "max_sog_kn": 25,
+      "max_gap_s": 600,
+      "max_implied_speed_ms": 18,
+      "max_cases": 12,
+      "max_cases_per_ship": 2,
+      "min_distance_m": 15000,
+      "max_distance_m": 100000,
+      "duration_s": 7200,
+      "duration_tolerance_s": 180,
+      "min_points": 30
+    },
+    "simulation": {
+      "horizon_s": 7200,
+      "dt_s": 30,
+      "arrival_radius_m": 2000,
+      "nomoto_T_s": 90,
+      "nomoto_K_per_s": 0.01,
+      "speed_T_s": 120,
+      "rudder_max_rad": 0.3,
+      "power_min": 0.2,
+      "power_max": 1,
+      "wave_speed_coeff_per_m2": 0.025,
+      "wave_load_coeff_per_m2": 0.12,
+      "wave_direction_weight": 0.35,
+      "maneuver_coeff_per_rad": 0.1,
+      "co2_proxy_factor": 3.2,
+      "exposure_wave_scale_m": 1,
+      "exposure_current_scale_ms": 1,
+      "era5_role": "characterization_only",
+      "wave_direction": "from_clockwise_north",
+      "initial_velocity": "SOG_COG_minus_current_no_sideslip",
+      "land_policy": "persistent_missing_mask_proxy_not_navigation_chart"
+    },
+    "optimization": {
+      "population": 80,
+      "budget": 12000,
+      "elite_ratio": 0.25,
+      "regularization": 0.08,
+      "clusters": 6,
+      "archive_size": 300,
+      "restarts": 30,
+      "dimensions": [
+        20,
+        40,
+        80,
+        120,
+        160
+      ],
+      "scenarios": [
+        "full",
+        "waves",
+        "currents"
+      ],
+      "methods": [
+        "MOEDA",
+        "NSGA2",
+        "RANDOM",
+        "ASTAR_STATIC_NSGA2"
+      ],
+      "objectives": [
+        "fuel_proxy_s",
+        "exposure_s"
+      ],
+      "checkpoint_evals": 80
+    },
+    "pilot": {
+      "budget": 320,
+      "restarts": 2,
+      "dimensions": [
+        20,
+        80,
+        160
+      ],
+      "cases": 2,
+      "workers": [
+        1,
+        4,
+        6
+      ]
+    },
+    "graph": {
+      "grid_m": 3000,
+      "margin_m": 12000,
+      "max_nodes": 10000,
+      "seed_fraction": 0.25,
+      "noise_sd": 0.02
+    },
+    "statistics": {
+      "bootstrap_repetitions": 2000,
+      "unit": "ship_means_after_case_restart_aggregation",
+      "holm_family": "pairwise_methods_per_stage_scenario_dimension_metric",
+      "hv_reference": [
+        1.1,
+        1.1
+      ],
+      "reference_rule": "pooled_feasible_all_checkpoints_per_stage_case_scenario_including_dimensions; freeze_on_report",
+      "weights": [
+        0.5,
+        0.5
+      ]
+    },
+    "sensitivity": {
+      "populations": [
+        40,
+        80,
+        120
+      ],
+      "elite_ratios": [
+        0.15,
+        0.25,
+        0.35
+      ],
+      "budgets": [
+        6000,
+        12000,
+        18000
+      ],
+      "nomoto_T_s": [
+        45,
+        90,
+        180
+      ],
+      "nomoto_K_per_s": [
+        0.005,
+        0.01,
+        0.02
+      ],
+      "restarts": 5
+    }
+  },
+  "manifest_hash": "5e62bced513f39002b298b1cf7d128165917ddaae3f71609136c64e56ab41bfb",
+  "environment_mapped_MB": 285.84321784973145,
+  "memory_note": "read-only NPY mmap shared by OS; per-process peak RSS also includes mapped pages",
+  "stage_counts": {
+    "ablation": 240,
+    "main": 4320,
+    "scaling": 27000,
+    "sensitivity_budget": 180,
+    "sensitivity_elites": 180,
+    "sensitivity_nomoto_K_per_s": 180,
+    "sensitivity_nomoto_T_s": 180,
+    "sensitivity_population": 180
+  },
+  "forecast_seconds_measured_groups_only": {
+    "ablation": 1627.1061937500235,
+    "main": 58940.60900626846,
+    "scaling": 215899.2454500194,
+    "sensitivity_budget": 2477.22339375332,
+    "sensitivity_elites": 2477.22339375332,
+    "sensitivity_nomoto_K_per_s": 2477.22339375332,
+    "sensitivity_nomoto_T_s": 2477.22339375332,
+    "sensitivity_population": 2477.22339375332
+  },
+  "tasks_without_pilot_rate": 10920
+}

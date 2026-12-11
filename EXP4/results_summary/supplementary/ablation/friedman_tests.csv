@@ -1,0 +1,11 @@
+configuration_id,metric,methods_json,n_methods,n_total_vessels,n_complete_vessels,n_matched_cases,statistic,p_value,status
+b778f078677a5b6e9d0b,hypervolume,"[""MOEDA"",""MOEDA_DIAG"",""MOEDA_NOARCHIVE"",""MOEDA_NOELITE""]",4,7,7,12,5.999999999999979,0.11161022509471347,asymptotic_small_sample_caution
+b778f078677a5b6e9d0b,igd_plus,"[""MOEDA"",""MOEDA_DIAG"",""MOEDA_NOARCHIVE"",""MOEDA_NOELITE""]",4,7,2,3,,,fewer_than_three_complete_vessels
+b778f078677a5b6e9d0b,feasible_run,"[""MOEDA"",""MOEDA_DIAG"",""MOEDA_NOARCHIVE"",""MOEDA_NOELITE""]",4,7,7,12,0.0,1.0,all_methods_tied_within_every_block
+b778f078677a5b6e9d0b,candidate_feasibility,"[""MOEDA"",""MOEDA_DIAG"",""MOEDA_NOARCHIVE"",""MOEDA_NOELITE""]",4,7,7,12,5.999999999999979,0.11161022509471347,asymptotic_small_sample_caution
+b778f078677a5b6e9d0b,worker_total_seconds,"[""MOEDA"",""MOEDA_DIAG"",""MOEDA_NOARCHIVE"",""MOEDA_NOELITE""]",4,7,7,12,3.857142857142861,0.2773090569001112,asymptotic_small_sample_caution
+b778f078677a5b6e9d0b,fuel_proxy_s,"[""MOEDA"",""MOEDA_DIAG"",""MOEDA_NOARCHIVE"",""MOEDA_NOELITE""]",4,7,2,3,,,fewer_than_three_complete_vessels
+b778f078677a5b6e9d0b,exposure_s,"[""MOEDA"",""MOEDA_DIAG"",""MOEDA_NOARCHIVE"",""MOEDA_NOELITE""]",4,7,2,3,,,fewer_than_three_complete_vessels
+b778f078677a5b6e9d0b,energy_proxy_s,"[""MOEDA"",""MOEDA_DIAG"",""MOEDA_NOARCHIVE"",""MOEDA_NOELITE""]",4,7,2,3,,,fewer_than_three_complete_vessels
+b778f078677a5b6e9d0b,co2_proxy,"[""MOEDA"",""MOEDA_DIAG"",""MOEDA_NOARCHIVE"",""MOEDA_NOELITE""]",4,7,2,3,,,fewer_than_three_complete_vessels
+b778f078677a5b6e9d0b,arrival_time_s,"[""MOEDA"",""MOEDA_DIAG"",""MOEDA_NOARCHIVE"",""MOEDA_NOELITE""]",4,7,2,3,,,fewer_than_three_complete_vessels

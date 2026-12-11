@@ -1,0 +1,8 @@
+{
+  "accepted": 30,
+  "ais_scope": "Revalidated all rows of preserved tracks; raw archives hashed, not fully reselected. UTC assumed from DMA export convention, timestamps naive.",
+  "bathymetry": false,
+  "excluded": 0,
+  "independent_land_mask": false,
+  "pilot": 2
+}

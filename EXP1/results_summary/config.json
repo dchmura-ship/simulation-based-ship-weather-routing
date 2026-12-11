@@ -1,0 +1,85 @@
+{
+  "version": "full_1",
+  "smoke": false,
+  "population": 60,
+  "generations": 40,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71
+  ],
+  "scenarios": [
+    "full",
+    "waves",
+    "currents"
+  ],
+  "planned_runs": 90,
+  "evaluations_per_run": 2400,
+  "integration_dt": 30,
+  "verification_dt": 15,
+  "control_interval_s": 1800,
+  "heading_update_interval_s": 1800,
+  "control_steps": 40,
+  "horizon_s": 72000,
+  "arrival_radius_m": 2000,
+  "reference": [
+    1.1,
+    1.1,
+    1.1
+  ],
+  "normalization": [
+    72000,
+    72000,
+    884.8604124622943
+  ],
+  "sha256": {
+    "model.py": "573e4c4c917dc68b2880cbd3ece4695e5620623885baa75f16b72c313b7d76b9",
+    "run_full.py": "6f968740a07ceb72bc16597b372c200fbb807c0bcc81eed528a4de3e59159cfe",
+    "case.json": "2072066913ba8c49135b2a2127c4955833ef5567c26bdd4158de5e5f92329bb1",
+    "audit.py": "1fb1be06d7e2b54d042125aacc7385c6be41098b1183910b3fc222b91c452598",
+    "plot_results.py": "205e0b2098052ad3c1e70fa138131d798afea8748ff9df70f21fcbe2b467571c",
+    "bootstrap.py": "f2b0b0cb50a2e7b527ef5aee8d37b3594595bd6ece793385abefd6ec97319f26",
+    "selected_ais.csv": "ebd9b4bd85463c560238a78d746442508e3dcbfea178813103c83d622d43f4ca"
+  },
+  "environment_sha256": {
+    "waves": "115e2d7f03ac88ef2fa0eff448e84d54d1b379ee14352ed4a9aec77a4a551064",
+    "currents": "7bb919444702c16d8175a16c15b94abb42112368943fbde258f22595c0e94eb3"
+  },
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scipy": "1.18.1",
+    "pymoo": "0.6.2",
+    "xarray": "2026.9.0",
+    "netCDF4": "1.7.5.1.post1"
+  }
+}

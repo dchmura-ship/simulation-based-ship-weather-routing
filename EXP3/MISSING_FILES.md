@@ -1,0 +1,5 @@
+# Deliberate exclusions and unverified components
+
+Final EXP3 v3 source and final-study identification are now available. The archive intentionally excludes the 1.4 GB checkpoint database, full evaluation JSONL journals, raw_trials.csv, nominal_fronts.csv, optimizer_convergence.csv, individual trajectory tables/maps/controls, separate pilot runs, raw AIS and environmental inputs, vendor binaries and caches. These omissions keep the package comparable in scope to the earlier EXP1/EXP2/EXP4 source packages; they are not claims that the final results are missing from the author's disk.
+
+Full table/figure regeneration needs those original large outputs, and maps also need external inputs. Historical regression validation additionally expects an old v2 checkpoint; this is not included or required for inspecting final v3 summaries. Full dependency installation and computational reproduction were not independently performed. Final manuscript, approved license/citation metadata and confirmed data redistribution terms remain required for release.

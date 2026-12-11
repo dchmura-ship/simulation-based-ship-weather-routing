@@ -1,0 +1,47 @@
+{
+  "success": {
+    "n_days": 5,
+    "mean_difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "note": "Departure-date cluster sensitivity, not proof of environmental independence; nearby days can also be correlated"
+  },
+  "hv": {
+    "n_days": 5,
+    "mean_difference": -0.000893710711659333,
+    "ci95": [
+      -0.004824818776878383,
+      0.0022729793774098807
+    ],
+    "note": "Departure-date cluster sensitivity, not proof of environmental independence; nearby days can also be correlated"
+  },
+  "fuel_kg": {
+    "n_days": 5,
+    "mean_difference": -76.9052545387638,
+    "ci95": [
+      -85.76096526743818,
+      -70.22128738291026
+    ],
+    "note": "Departure-date cluster sensitivity, not proof of environmental independence; nearby days can also be correlated"
+  },
+  "time_s": {
+    "n_days": 5,
+    "mean_difference": 88.32070383737032,
+    "ci95": [
+      28.516690470760693,
+      162.17370491824187
+    ],
+    "note": "Departure-date cluster sensitivity, not proof of environmental independence; nearby days can also be correlated"
+  },
+  "exposure_s": {
+    "n_days": 5,
+    "mean_difference": 156.79326450819516,
+    "ci95": [
+      66.77479078219854,
+      285.7401587607914
+    ],
+    "note": "Departure-date cluster sensitivity, not proof of environmental independence; nearby days can also be correlated"
+  }
+}

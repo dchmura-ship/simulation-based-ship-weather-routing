@@ -1,0 +1,684 @@
+{
+  "tools/validate_repository.py": [
+    "ast",
+    "csv",
+    "hashlib",
+    "json",
+    "pathlib",
+    "re",
+    "sys"
+  ],
+  "EXP1/analysis/reproduce_statistics.py": [
+    "ast",
+    "itertools",
+    "json",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "scipy",
+    "types"
+  ],
+  "EXP1/src/audit.py": [
+    "hashlib",
+    "json",
+    "numpy",
+    "os",
+    "pandas",
+    "pathlib",
+    "xarray",
+    "zipfile"
+  ],
+  "EXP1/src/bootstrap.py": [
+    "pathlib",
+    "runpy",
+    "sys"
+  ],
+  "EXP1/src/model.py": [
+    "argparse",
+    "audit",
+    "collections",
+    "json",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "plot_results",
+    "pymoo",
+    "scipy",
+    "xarray"
+  ],
+  "EXP1/src/plot_results.py": [
+    "audit",
+    "json",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "sys",
+    "xarray"
+  ],
+  "EXP1/src/run_full.py": [
+    "argparse",
+    "collections",
+    "datetime",
+    "hashlib",
+    "itertools",
+    "json",
+    "model",
+    "msvcrt",
+    "netCDF4",
+    "numpy",
+    "os",
+    "pandas",
+    "pathlib",
+    "platform",
+    "plot_results",
+    "pymoo",
+    "scipy",
+    "sys",
+    "time",
+    "xarray"
+  ],
+  "EXP1/analysis/historical_stability_v6/audit.py": [
+    "hashlib",
+    "json",
+    "numpy",
+    "os",
+    "pandas",
+    "pathlib",
+    "xarray",
+    "zipfile"
+  ],
+  "EXP1/analysis/historical_stability_v6/bootstrap.py": [
+    "pathlib",
+    "runpy",
+    "sys"
+  ],
+  "EXP1/analysis/historical_stability_v6/model.py": [
+    "argparse",
+    "audit",
+    "collections",
+    "json",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "plot_results",
+    "pymoo",
+    "scipy",
+    "xarray"
+  ],
+  "EXP1/analysis/historical_stability_v6/run_stability.py": [
+    "datetime",
+    "hashlib",
+    "json",
+    "model",
+    "numpy",
+    "pandas",
+    "pathlib"
+  ],
+  "EXP2/analysis/reproduce_statistics.py": [
+    "ast",
+    "itertools",
+    "json",
+    "numpy",
+    "pandas",
+    "pathlib"
+  ],
+  "EXP2/src/bootstrap_local.py": [
+    "pathlib",
+    "runpy",
+    "sys"
+  ],
+  "EXP2/src/main.py": [
+    "argparse",
+    "exp2",
+    "pathlib"
+  ],
+  "EXP2/src/exp2/checkpoints.py": [
+    "pathlib",
+    "time"
+  ],
+  "EXP2/src/exp2/common.py": [
+    "hashlib",
+    "json",
+    "numpy",
+    "os",
+    "pathlib"
+  ],
+  "EXP2/src/exp2/data.py": [
+    "collections",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "time",
+    "zipfile"
+  ],
+  "EXP2/src/exp2/environment.py": [
+    "numpy",
+    "scipy",
+    "xarray"
+  ],
+  "EXP2/src/exp2/extended_report.py": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "pathlib"
+  ],
+  "EXP2/src/exp2/graph.py": [
+    "heapq",
+    "itertools",
+    "numpy",
+    "time"
+  ],
+  "EXP2/src/exp2/model.py": [
+    "numpy"
+  ],
+  "EXP2/src/exp2/optimize.py": [
+    "collections",
+    "numpy",
+    "pymoo",
+    "time"
+  ],
+  "EXP2/src/exp2/report.py": [
+    "itertools",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "scipy"
+  ],
+  "EXP2/src/exp2/resources.py": [
+    "ctypes",
+    "functools",
+    "os",
+    "threading",
+    "time"
+  ],
+  "EXP2/src/exp2/runner.py": [
+    "datetime",
+    "numpy",
+    "pathlib",
+    "platform",
+    "time"
+  ],
+  "EXP2/src/exp2/scaling.py": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "pathlib"
+  ],
+  "EXP2/src/exp2/tests.py": [
+    "numpy",
+    "pathlib",
+    "tempfile",
+    "time",
+    "unittest"
+  ],
+  "EXP2/src/exp2/__init__.py": [],
+  "EXP3/analysis/check_saved_statistics.py": [
+    "ast",
+    "hashlib",
+    "itertools",
+    "json",
+    "numpy",
+    "pandas",
+    "pathlib"
+  ],
+  "EXP3/src/analysis_stats.py": [
+    "common",
+    "itertools",
+    "numpy",
+    "optimize",
+    "pandas"
+  ],
+  "EXP3/src/assess.py": [
+    "common",
+    "datetime",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "storage",
+    "sys",
+    "time"
+  ],
+  "EXP3/src/audit.py": [
+    "common",
+    "copy",
+    "environment",
+    "json",
+    "model",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "shutil",
+    "xarray",
+    "zipfile"
+  ],
+  "EXP3/src/audit_design_ais.py": [
+    "common",
+    "model",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "zipfile"
+  ],
+  "EXP3/src/audit_sources.py": [
+    "common",
+    "pandas",
+    "pathlib"
+  ],
+  "EXP3/src/bootstrap_local.py": [
+    "os",
+    "pathlib",
+    "runpy",
+    "sys"
+  ],
+  "EXP3/src/common.py": [
+    "fcntl",
+    "hashlib",
+    "importlib",
+    "json",
+    "msvcrt",
+    "numpy",
+    "os",
+    "pathlib",
+    "sys",
+    "time"
+  ],
+  "EXP3/src/environment.py": [
+    "common",
+    "numpy",
+    "xarray"
+  ],
+  "EXP3/src/kernel.py": [
+    "math",
+    "numba",
+    "numpy",
+    "scipy"
+  ],
+  "EXP3/src/main.py": [
+    "argparse",
+    "audit",
+    "common",
+    "copy",
+    "csv",
+    "datetime",
+    "environment",
+    "math",
+    "model",
+    "numpy",
+    "optimize",
+    "pathlib",
+    "reporting",
+    "storage",
+    "sys",
+    "tests",
+    "time",
+    "uuid"
+  ],
+  "EXP3/src/model.py": [
+    "concurrent",
+    "copy",
+    "kernel",
+    "math",
+    "numpy"
+  ],
+  "EXP3/src/optimize.py": [
+    "common",
+    "math",
+    "model",
+    "numba",
+    "numpy",
+    "time"
+  ],
+  "EXP3/src/reporting.py": [
+    "analysis_stats",
+    "common",
+    "csv",
+    "json",
+    "matplotlib",
+    "model",
+    "numpy",
+    "optimize",
+    "pandas",
+    "time"
+  ],
+  "EXP3/src/storage.py": [
+    "common",
+    "ctypes",
+    "datetime",
+    "json",
+    "os",
+    "pathlib",
+    "shutil",
+    "sqlite3",
+    "threading",
+    "time",
+    "zoneinfo"
+  ],
+  "EXP3/src/tests.py": [
+    "analysis_stats",
+    "common",
+    "copy",
+    "environment",
+    "json",
+    "kernel",
+    "math",
+    "model",
+    "numpy",
+    "optimize",
+    "pathlib",
+    "storage",
+    "subprocess",
+    "sys",
+    "tempfile",
+    "time",
+    "unittest"
+  ],
+  "EXP3/src/validation_tools/frozen_regression_and_benchmark.py": [
+    "common",
+    "copy",
+    "environment",
+    "json",
+    "model",
+    "numpy",
+    "sqlite3",
+    "time"
+  ],
+  "EXP3/src/validation_tools/independent_oracle.py": [
+    "common",
+    "environment",
+    "math",
+    "model",
+    "numpy",
+    "scipy",
+    "time"
+  ],
+  "EXP4/analysis/exp4_supplementary.py": [
+    "collections",
+    "csv",
+    "ctypes",
+    "datetime",
+    "experiment",
+    "gzip",
+    "hashlib",
+    "importlib",
+    "itertools",
+    "json",
+    "math",
+    "numpy",
+    "os",
+    "pathlib",
+    "platform",
+    "result_codec",
+    "scipy",
+    "shutil",
+    "sqlite3",
+    "struct",
+    "sys",
+    "time",
+    "winreg",
+    "zipfile",
+    "zlib"
+  ],
+  "EXP4/src/algorithms.py": [
+    "collections",
+    "common",
+    "graph_seed",
+    "numpy",
+    "pymoo",
+    "time"
+  ],
+  "EXP4/src/audit_legacy.py": [
+    "ast",
+    "common",
+    "hashlib",
+    "json",
+    "pandas",
+    "pathlib",
+    "shutil"
+  ],
+  "EXP4/src/calibrate.py": [
+    "argparse",
+    "common",
+    "experiment",
+    "json",
+    "time"
+  ],
+  "EXP4/src/common.py": [
+    "ctypes",
+    "hashlib",
+    "json",
+    "os",
+    "pathlib",
+    "time"
+  ],
+  "EXP4/src/deliver.py": [
+    "common",
+    "experiment",
+    "html",
+    "json",
+    "pandas",
+    "pathlib"
+  ],
+  "EXP4/src/environment.py": [
+    "common",
+    "itertools",
+    "json",
+    "netCDF4",
+    "numpy",
+    "pathlib",
+    "scipy"
+  ],
+  "EXP4/src/experiment.py": [
+    "algorithms",
+    "argparse",
+    "common",
+    "concurrent",
+    "copy",
+    "datetime",
+    "environment",
+    "gzip",
+    "importlib",
+    "inspect_inputs",
+    "json",
+    "os",
+    "pathlib",
+    "platform",
+    "prepare_ais",
+    "reporting",
+    "result_codec",
+    "simulator",
+    "sys",
+    "time",
+    "traceback",
+    "validation",
+    "zoneinfo"
+  ],
+  "EXP4/src/full_launcher.py": [
+    "argparse",
+    "common",
+    "csv",
+    "ctypes",
+    "datetime",
+    "experiment",
+    "json",
+    "os",
+    "pathlib",
+    "subprocess",
+    "sys",
+    "time"
+  ],
+  "EXP4/src/graph_seed.py": [
+    "heapq",
+    "numpy",
+    "time"
+  ],
+  "EXP4/src/inspect_inputs.py": [
+    "ast",
+    "csv",
+    "hashlib",
+    "io",
+    "json",
+    "netCDF4",
+    "numpy",
+    "os",
+    "pandas",
+    "pathlib",
+    "zipfile"
+  ],
+  "EXP4/src/prepare_ais.py": [
+    "collections",
+    "common",
+    "environment",
+    "json",
+    "numpy",
+    "os",
+    "pandas",
+    "pathlib",
+    "pyproj",
+    "time",
+    "zipfile"
+  ],
+  "EXP4/src/provenance.py": [
+    "common",
+    "hashlib",
+    "json",
+    "pathlib",
+    "time"
+  ],
+  "EXP4/src/reporting.py": [
+    "algorithms",
+    "common",
+    "environment",
+    "experiment",
+    "html",
+    "itertools",
+    "json",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "pymoo",
+    "scipy",
+    "simulator",
+    "time"
+  ],
+  "EXP4/src/report_from_audit.py": [
+    "collections",
+    "csv",
+    "experiment",
+    "hashlib",
+    "html",
+    "itertools",
+    "json",
+    "matplotlib",
+    "numpy",
+    "pathlib",
+    "scipy",
+    "sys",
+    "time",
+    "zipfile"
+  ],
+  "EXP4/src/result_codec.py": [
+    "algorithms",
+    "base64",
+    "common",
+    "copy",
+    "experiment",
+    "json",
+    "numpy",
+    "simulator",
+    "zlib"
+  ],
+  "EXP4/src/resume_test.py": [
+    "common",
+    "copy",
+    "experiment",
+    "json",
+    "subprocess",
+    "sys",
+    "time"
+  ],
+  "EXP4/src/simulator.py": [
+    "environment",
+    "numpy",
+    "pyproj",
+    "time"
+  ],
+  "EXP4/src/validation.py": [
+    "common",
+    "copy",
+    "experiment",
+    "json",
+    "numpy",
+    "pandas",
+    "simulator",
+    "subprocess",
+    "sys",
+    "time"
+  ],
+  "EXP4/src/verify_optimization.py": [
+    "common",
+    "experiment",
+    "hashlib",
+    "json"
+  ],
+  "EXP4/tests/check_indicators.py": [
+    "ast",
+    "json",
+    "numpy",
+    "pathlib",
+    "scipy"
+  ],
+  "EXP4/visualization/rebuild_saved_report.py": [
+    "collections",
+    "csv",
+    "hashlib",
+    "html",
+    "itertools",
+    "json",
+    "matplotlib",
+    "numpy",
+    "pathlib",
+    "scipy",
+    "sys",
+    "time",
+    "zipfile"
+  ],
+  "EXP4/src/audit_full/check_results.py": [
+    "collections",
+    "csv",
+    "experiment",
+    "gzip",
+    "itertools",
+    "json",
+    "numpy",
+    "pathlib",
+    "result_codec",
+    "scipy",
+    "sys",
+    "time"
+  ],
+  "EXP4/src/audit_full/check_trajectories.py": [
+    "ast",
+    "environment",
+    "experiment",
+    "gzip",
+    "json",
+    "numpy",
+    "pathlib",
+    "result_codec",
+    "simulator",
+    "sys",
+    "time",
+    "types"
+  ],
+  "EXP4/src/audit_full/summarize.py": [
+    "collections",
+    "csv",
+    "html",
+    "json",
+    "pathlib",
+    "statistics"
+  ]
+}

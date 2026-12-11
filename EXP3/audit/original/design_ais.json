@@ -1,0 +1,20 @@
+[
+  {
+    "case_id": "dk_218797000_1770168421",
+    "conflicting_timestamp_rows_removed": 138,
+    "max_gap_s": 18.0,
+    "max_position_speed_m_s": 14.378519580578894,
+    "passed": true,
+    "points": 3064,
+    "sha256": "59517d70d6f4fa96fad30941c3e2c2932af07fc608cabac2f8ad994c7a43cd84"
+  },
+  {
+    "case_id": "dk_667002491_1769928825",
+    "conflicting_timestamp_rows_removed": 0,
+    "max_gap_s": 120.0,
+    "max_position_speed_m_s": 16.833075429665367,
+    "passed": true,
+    "points": 783,
+    "sha256": "8c487ad0f630647f3e04dc9fe1b959d4c9a1c275b885f4e0a2724a5c1f573d0d"
+  }
+]

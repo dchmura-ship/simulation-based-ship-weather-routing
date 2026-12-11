@@ -1,0 +1,19 @@
+# EXP2 — graph initialization and NSGA-II
+
+**Selected evidence:** `exp2_baltic_v2/runs/full_20261117T142539658150Z`; completed 30-case run with all 16 recorded code hashes matching. The older v1, revised diagnostics and GECCO packages are not substituted for this design.
+
+Objective: compare static/dynamic graph paths and the effect of graph initialization on NSGA-II using common AIS-derived cases, forcing and reference-vessel dynamics. Source package `src/exp2/` contains the graph search, model, preparation, optimizer, resource measurement, checkpoint handling, inference and figure generation. Representative selection remains in `optimize.py`; no new selection rule is introduced.
+
+Design: 30 distinct vessels, 10 cases in each environmental-variability tercile; 10 paired seeds 42–51; random versus seeded NSGA-II; population 40; 600 actual optimizer calls per run; 600 runs and 360,000 optimizer evaluations. Graph searches cover two spatial resolutions (2,000/4,000 m) and two time bins (300/900 s), static/dynamic, giving 240 graph searches. Integration is 30 s with 15 s checks. Configuration, physical parameters, seed fallbacks, selection seed, normalization and inference seeds remain in `src/config.json`. A separate scaling benchmark is not silently added to the 600 main runs.
+
+Installation: Python 3.12.14 recorded, original constraints in `requirements.txt`; the complete historical dependency lock is unavailable. Use an isolated environment: `python -m pip install -r EXP2/requirements.txt`. Preserving these broad constraints alone does not ensure numerical identity.
+
+Inputs: original Baltic wave/current grids, Danish AIS and frozen prepared files; restore under `src/data/external/` and `src/prepared/` as documented in the root data-availability file. From `EXP2/src`, `python main.py prepare` rebuilds preparation when authorized inputs are available. It can scan large archives and was not executed here.
+
+Full execution (not performed): from `EXP2/src`, `python main.py full`. `python main.py report --out <restored-full-run>` calls original table/figure generation and requires complete per-case results and environment. `python main.py scaling --out <run>` is a computational benchmark, not a lightweight check. See CLI definitions before running. Auto/pilot modes can start computation and were not invoked.
+
+Saved-statistics reproduction: from repository root, `python EXP2/analysis/reproduce_statistics.py`. It invokes original `paired_inference` and `holm` functions on saved case effects and strata and reproduces all primary test objects within 1e-12. Existing `results_summary/` contains original main, secondary, convergence, resource, scaling and graph comparison tables. Map/front rendering needs omitted per-case trajectory records and external forcing; full manuscript figure matching remains unverified.
+
+Expected full outputs: `runs.csv`, `graphs.csv`, `statistics.json`, `secondary_statistics.json`, descriptive and paired tables, convergence tables/figure, resource/scaling tables and per-case route/front/environment figures. Primary inference averages paired restarts within cases (one vessel per case), uses stratified bootstrap/sign-flip tests and Holm correction. Empty feasible fronts have HV=0; raw objective comparisons condition on common feasibility. Runtime includes separate graph/optimizer/procedure accounting; do not add overlapping timers.
+
+The original main summary reports 361,680 simulator calls including diagnostics, distinct from 360,000 optimizer calls. Execution is sequential and may require many hours. The vessel model is uncalibrated; historical AIS/CMEMS use does not validate real fuel savings, operational forecasts or navigation safety. Full import/simulation checks were not completed because NetCDF support is blocked on the audit host.

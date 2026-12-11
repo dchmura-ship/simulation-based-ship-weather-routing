@@ -1,0 +1,1204 @@
+{
+  "b778f078677a5b6e9d0b": {
+    "configuration": {
+      "stage": "ablation",
+      "scenario": "full",
+      "D": 80,
+      "population": 80,
+      "budget": 12000,
+      "extra": {}
+    },
+    "methods": {
+      "MOEDA_NOARCHIVE": {
+        "runs": 60,
+        "feasible_runs": 15,
+        "available_final_hv": 60,
+        "available_final_igd_plus": 15,
+        "available_feasible_objective_representatives": 15
+      },
+      "MOEDA_DIAG": {
+        "runs": 60,
+        "feasible_runs": 15,
+        "available_final_hv": 60,
+        "available_final_igd_plus": 15,
+        "available_feasible_objective_representatives": 15
+      },
+      "MOEDA": {
+        "runs": 60,
+        "feasible_runs": 15,
+        "available_final_hv": 60,
+        "available_final_igd_plus": 15,
+        "available_feasible_objective_representatives": 15
+      },
+      "MOEDA_NOELITE": {
+        "runs": 60,
+        "feasible_runs": 15,
+        "available_final_hv": 60,
+        "available_final_igd_plus": 15,
+        "available_feasible_objective_representatives": 15
+      }
+    },
+    "between_method_tests_applicability": "see_per_metric_paired_vessel_counts"
+  },
+  "9b9cdb9355964db115bf": {
+    "configuration": {
+      "stage": "main",
+      "scenario": "full",
+      "D": 80,
+      "population": 80,
+      "budget": 12000,
+      "extra": {}
+    },
+    "methods": {
+      "ASTAR_STATIC_NSGA2": {
+        "runs": 360,
+        "feasible_runs": 268,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 268,
+        "available_feasible_objective_representatives": 268
+      },
+      "NSGA2": {
+        "runs": 360,
+        "feasible_runs": 237,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 237,
+        "available_feasible_objective_representatives": 237
+      },
+      "RANDOM": {
+        "runs": 360,
+        "feasible_runs": 88,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 88,
+        "available_feasible_objective_representatives": 88
+      },
+      "MOEDA": {
+        "runs": 360,
+        "feasible_runs": 90,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 90,
+        "available_feasible_objective_representatives": 90
+      }
+    },
+    "between_method_tests_applicability": "see_per_metric_paired_vessel_counts"
+  },
+  "542d779e0d772f54fb69": {
+    "configuration": {
+      "stage": "main",
+      "scenario": "currents",
+      "D": 80,
+      "population": 80,
+      "budget": 12000,
+      "extra": {}
+    },
+    "methods": {
+      "MOEDA": {
+        "runs": 360,
+        "feasible_runs": 245,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 245,
+        "available_feasible_objective_representatives": 245
+      },
+      "RANDOM": {
+        "runs": 360,
+        "feasible_runs": 195,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 195,
+        "available_feasible_objective_representatives": 195
+      },
+      "NSGA2": {
+        "runs": 360,
+        "feasible_runs": 314,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 314,
+        "available_feasible_objective_representatives": 314
+      },
+      "ASTAR_STATIC_NSGA2": {
+        "runs": 360,
+        "feasible_runs": 330,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 330,
+        "available_feasible_objective_representatives": 330
+      }
+    },
+    "between_method_tests_applicability": "see_per_metric_paired_vessel_counts"
+  },
+  "de11dc3b0a886ccf5eef": {
+    "configuration": {
+      "stage": "main",
+      "scenario": "waves",
+      "D": 80,
+      "population": 80,
+      "budget": 12000,
+      "extra": {}
+    },
+    "methods": {
+      "RANDOM": {
+        "runs": 360,
+        "feasible_runs": 90,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 90,
+        "available_feasible_objective_representatives": 90
+      },
+      "NSGA2": {
+        "runs": 360,
+        "feasible_runs": 217,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 217,
+        "available_feasible_objective_representatives": 217
+      },
+      "ASTAR_STATIC_NSGA2": {
+        "runs": 360,
+        "feasible_runs": 221,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 221,
+        "available_feasible_objective_representatives": 221
+      },
+      "MOEDA": {
+        "runs": 360,
+        "feasible_runs": 90,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 90,
+        "available_feasible_objective_representatives": 90
+      }
+    },
+    "between_method_tests_applicability": "see_per_metric_paired_vessel_counts"
+  },
+  "0099c6fcade764a2657d": {
+    "configuration": {
+      "stage": "scaling",
+      "scenario": "waves",
+      "D": 80,
+      "population": 80,
+      "budget": 12000,
+      "extra": {}
+    },
+    "methods": {
+      "RANDOM": {
+        "runs": 360,
+        "feasible_runs": 90,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 90,
+        "available_feasible_objective_representatives": 90
+      },
+      "MOEDA_DIAG": {
+        "runs": 360,
+        "feasible_runs": 92,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 92,
+        "available_feasible_objective_representatives": 92
+      },
+      "ASTAR_STATIC_NSGA2": {
+        "runs": 360,
+        "feasible_runs": 221,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 221,
+        "available_feasible_objective_representatives": 221
+      },
+      "MOEDA": {
+        "runs": 360,
+        "feasible_runs": 90,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 90,
+        "available_feasible_objective_representatives": 90
+      },
+      "NSGA2": {
+        "runs": 360,
+        "feasible_runs": 217,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 217,
+        "available_feasible_objective_representatives": 217
+      }
+    },
+    "between_method_tests_applicability": "see_per_metric_paired_vessel_counts"
+  },
+  "9466811c64606add0e2b": {
+    "configuration": {
+      "stage": "scaling",
+      "scenario": "full",
+      "D": 80,
+      "population": 80,
+      "budget": 12000,
+      "extra": {}
+    },
+    "methods": {
+      "RANDOM": {
+        "runs": 360,
+        "feasible_runs": 88,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 88,
+        "available_feasible_objective_representatives": 88
+      },
+      "MOEDA": {
+        "runs": 360,
+        "feasible_runs": 90,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 90,
+        "available_feasible_objective_representatives": 90
+      },
+      "MOEDA_DIAG": {
+        "runs": 360,
+        "feasible_runs": 90,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 90,
+        "available_feasible_objective_representatives": 90
+      },
+      "ASTAR_STATIC_NSGA2": {
+        "runs": 360,
+        "feasible_runs": 268,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 268,
+        "available_feasible_objective_representatives": 268
+      },
+      "NSGA2": {
+        "runs": 360,
+        "feasible_runs": 237,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 237,
+        "available_feasible_objective_representatives": 237
+      }
+    },
+    "between_method_tests_applicability": "see_per_metric_paired_vessel_counts"
+  },
+  "0632195e189af8cdb731": {
+    "configuration": {
+      "stage": "scaling",
+      "scenario": "currents",
+      "D": 120,
+      "population": 80,
+      "budget": 12000,
+      "extra": {}
+    },
+    "methods": {
+      "NSGA2": {
+        "runs": 360,
+        "feasible_runs": 300,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 300,
+        "available_feasible_objective_representatives": 300
+      },
+      "RANDOM": {
+        "runs": 360,
+        "feasible_runs": 202,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 202,
+        "available_feasible_objective_representatives": 202
+      },
+      "MOEDA": {
+        "runs": 360,
+        "feasible_runs": 248,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 248,
+        "available_feasible_objective_representatives": 248
+      },
+      "ASTAR_STATIC_NSGA2": {
+        "runs": 360,
+        "feasible_runs": 300,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 300,
+        "available_feasible_objective_representatives": 300
+      },
+      "MOEDA_DIAG": {
+        "runs": 360,
+        "feasible_runs": 262,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 262,
+        "available_feasible_objective_representatives": 262
+      }
+    },
+    "between_method_tests_applicability": "see_per_metric_paired_vessel_counts"
+  },
+  "541b7069dd4eab426496": {
+    "configuration": {
+      "stage": "scaling",
+      "scenario": "waves",
+      "D": 40,
+      "population": 80,
+      "budget": 12000,
+      "extra": {}
+    },
+    "methods": {
+      "NSGA2": {
+        "runs": 360,
+        "feasible_runs": 268,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 268,
+        "available_feasible_objective_representatives": 268
+      },
+      "MOEDA": {
+        "runs": 360,
+        "feasible_runs": 91,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 91,
+        "available_feasible_objective_representatives": 91
+      },
+      "ASTAR_STATIC_NSGA2": {
+        "runs": 360,
+        "feasible_runs": 300,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 300,
+        "available_feasible_objective_representatives": 300
+      },
+      "MOEDA_DIAG": {
+        "runs": 360,
+        "feasible_runs": 95,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 95,
+        "available_feasible_objective_representatives": 95
+      },
+      "RANDOM": {
+        "runs": 360,
+        "feasible_runs": 90,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 90,
+        "available_feasible_objective_representatives": 90
+      }
+    },
+    "between_method_tests_applicability": "see_per_metric_paired_vessel_counts"
+  },
+  "9b30efddd3faf02bd971": {
+    "configuration": {
+      "stage": "scaling",
+      "scenario": "currents",
+      "D": 40,
+      "population": 80,
+      "budget": 12000,
+      "extra": {}
+    },
+    "methods": {
+      "ASTAR_STATIC_NSGA2": {
+        "runs": 360,
+        "feasible_runs": 330,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 330,
+        "available_feasible_objective_representatives": 330
+      },
+      "NSGA2": {
+        "runs": 360,
+        "feasible_runs": 328,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 328,
+        "available_feasible_objective_representatives": 328
+      },
+      "MOEDA_DIAG": {
+        "runs": 360,
+        "feasible_runs": 263,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 263,
+        "available_feasible_objective_representatives": 263
+      },
+      "MOEDA": {
+        "runs": 360,
+        "feasible_runs": 251,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 251,
+        "available_feasible_objective_representatives": 251
+      },
+      "RANDOM": {
+        "runs": 360,
+        "feasible_runs": 158,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 158,
+        "available_feasible_objective_representatives": 158
+      }
+    },
+    "between_method_tests_applicability": "see_per_metric_paired_vessel_counts"
+  },
+  "fcd8d7bc8924dc0f824f": {
+    "configuration": {
+      "stage": "scaling",
+      "scenario": "full",
+      "D": 160,
+      "population": 80,
+      "budget": 12000,
+      "extra": {}
+    },
+    "methods": {
+      "NSGA2": {
+        "runs": 360,
+        "feasible_runs": 150,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 150,
+        "available_feasible_objective_representatives": 150
+      },
+      "ASTAR_STATIC_NSGA2": {
+        "runs": 360,
+        "feasible_runs": 176,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 176,
+        "available_feasible_objective_representatives": 176
+      },
+      "MOEDA_DIAG": {
+        "runs": 360,
+        "feasible_runs": 90,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 90,
+        "available_feasible_objective_representatives": 90
+      },
+      "MOEDA": {
+        "runs": 360,
+        "feasible_runs": 90,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 90,
+        "available_feasible_objective_representatives": 90
+      },
+      "RANDOM": {
+        "runs": 360,
+        "feasible_runs": 90,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 90,
+        "available_feasible_objective_representatives": 90
+      }
+    },
+    "between_method_tests_applicability": "see_per_metric_paired_vessel_counts"
+  },
+  "b554aa466ce437ac4368": {
+    "configuration": {
+      "stage": "scaling",
+      "scenario": "currents",
+      "D": 160,
+      "population": 80,
+      "budget": 12000,
+      "extra": {}
+    },
+    "methods": {
+      "ASTAR_STATIC_NSGA2": {
+        "runs": 360,
+        "feasible_runs": 300,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 300,
+        "available_feasible_objective_representatives": 300
+      },
+      "NSGA2": {
+        "runs": 360,
+        "feasible_runs": 300,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 300,
+        "available_feasible_objective_representatives": 300
+      },
+      "MOEDA_DIAG": {
+        "runs": 360,
+        "feasible_runs": 257,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 257,
+        "available_feasible_objective_representatives": 257
+      },
+      "RANDOM": {
+        "runs": 360,
+        "feasible_runs": 207,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 207,
+        "available_feasible_objective_representatives": 207
+      },
+      "MOEDA": {
+        "runs": 360,
+        "feasible_runs": 245,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 245,
+        "available_feasible_objective_representatives": 245
+      }
+    },
+    "between_method_tests_applicability": "see_per_metric_paired_vessel_counts"
+  },
+  "5f04f1407e05eb2554f9": {
+    "configuration": {
+      "stage": "scaling",
+      "scenario": "currents",
+      "D": 20,
+      "population": 80,
+      "budget": 12000,
+      "extra": {}
+    },
+    "methods": {
+      "MOEDA": {
+        "runs": 360,
+        "feasible_runs": 267,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 267,
+        "available_feasible_objective_representatives": 267
+      },
+      "RANDOM": {
+        "runs": 360,
+        "feasible_runs": 118,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 118,
+        "available_feasible_objective_representatives": 118
+      },
+      "NSGA2": {
+        "runs": 360,
+        "feasible_runs": 330,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 330,
+        "available_feasible_objective_representatives": 330
+      },
+      "ASTAR_STATIC_NSGA2": {
+        "runs": 360,
+        "feasible_runs": 330,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 330,
+        "available_feasible_objective_representatives": 330
+      },
+      "MOEDA_DIAG": {
+        "runs": 360,
+        "feasible_runs": 284,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 284,
+        "available_feasible_objective_representatives": 284
+      }
+    },
+    "between_method_tests_applicability": "see_per_metric_paired_vessel_counts"
+  },
+  "33153496aa24c97a6dc8": {
+    "configuration": {
+      "stage": "scaling",
+      "scenario": "currents",
+      "D": 80,
+      "population": 80,
+      "budget": 12000,
+      "extra": {}
+    },
+    "methods": {
+      "RANDOM": {
+        "runs": 360,
+        "feasible_runs": 195,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 195,
+        "available_feasible_objective_representatives": 195
+      },
+      "ASTAR_STATIC_NSGA2": {
+        "runs": 360,
+        "feasible_runs": 330,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 330,
+        "available_feasible_objective_representatives": 330
+      },
+      "MOEDA": {
+        "runs": 360,
+        "feasible_runs": 245,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 245,
+        "available_feasible_objective_representatives": 245
+      },
+      "MOEDA_DIAG": {
+        "runs": 360,
+        "feasible_runs": 268,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 268,
+        "available_feasible_objective_representatives": 268
+      },
+      "NSGA2": {
+        "runs": 360,
+        "feasible_runs": 314,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 314,
+        "available_feasible_objective_representatives": 314
+      }
+    },
+    "between_method_tests_applicability": "see_per_metric_paired_vessel_counts"
+  },
+  "76d25f9dd1d9aa9da6f5": {
+    "configuration": {
+      "stage": "scaling",
+      "scenario": "waves",
+      "D": 20,
+      "population": 80,
+      "budget": 12000,
+      "extra": {}
+    },
+    "methods": {
+      "MOEDA": {
+        "runs": 360,
+        "feasible_runs": 97,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 97,
+        "available_feasible_objective_representatives": 97
+      },
+      "NSGA2": {
+        "runs": 360,
+        "feasible_runs": 266,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 266,
+        "available_feasible_objective_representatives": 266
+      },
+      "MOEDA_DIAG": {
+        "runs": 360,
+        "feasible_runs": 114,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 114,
+        "available_feasible_objective_representatives": 114
+      },
+      "RANDOM": {
+        "runs": 360,
+        "feasible_runs": 84,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 84,
+        "available_feasible_objective_representatives": 84
+      },
+      "ASTAR_STATIC_NSGA2": {
+        "runs": 360,
+        "feasible_runs": 295,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 295,
+        "available_feasible_objective_representatives": 295
+      }
+    },
+    "between_method_tests_applicability": "see_per_metric_paired_vessel_counts"
+  },
+  "9a3d088f69d71fafdceb": {
+    "configuration": {
+      "stage": "scaling",
+      "scenario": "full",
+      "D": 40,
+      "population": 80,
+      "budget": 12000,
+      "extra": {}
+    },
+    "methods": {
+      "MOEDA_DIAG": {
+        "runs": 360,
+        "feasible_runs": 92,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 92,
+        "available_feasible_objective_representatives": 92
+      },
+      "ASTAR_STATIC_NSGA2": {
+        "runs": 360,
+        "feasible_runs": 278,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 278,
+        "available_feasible_objective_representatives": 278
+      },
+      "RANDOM": {
+        "runs": 360,
+        "feasible_runs": 72,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 72,
+        "available_feasible_objective_representatives": 72
+      },
+      "MOEDA": {
+        "runs": 360,
+        "feasible_runs": 90,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 90,
+        "available_feasible_objective_representatives": 90
+      },
+      "NSGA2": {
+        "runs": 360,
+        "feasible_runs": 268,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 268,
+        "available_feasible_objective_representatives": 268
+      }
+    },
+    "between_method_tests_applicability": "see_per_metric_paired_vessel_counts"
+  },
+  "b075a5ebc0cf25701411": {
+    "configuration": {
+      "stage": "scaling",
+      "scenario": "full",
+      "D": 120,
+      "population": 80,
+      "budget": 12000,
+      "extra": {}
+    },
+    "methods": {
+      "RANDOM": {
+        "runs": 360,
+        "feasible_runs": 90,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 90,
+        "available_feasible_objective_representatives": 90
+      },
+      "MOEDA_DIAG": {
+        "runs": 360,
+        "feasible_runs": 90,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 90,
+        "available_feasible_objective_representatives": 90
+      },
+      "ASTAR_STATIC_NSGA2": {
+        "runs": 360,
+        "feasible_runs": 183,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 183,
+        "available_feasible_objective_representatives": 183
+      },
+      "NSGA2": {
+        "runs": 360,
+        "feasible_runs": 177,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 177,
+        "available_feasible_objective_representatives": 177
+      },
+      "MOEDA": {
+        "runs": 360,
+        "feasible_runs": 90,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 90,
+        "available_feasible_objective_representatives": 90
+      }
+    },
+    "between_method_tests_applicability": "see_per_metric_paired_vessel_counts"
+  },
+  "399f6f31ed534cb8c4e5": {
+    "configuration": {
+      "stage": "scaling",
+      "scenario": "full",
+      "D": 20,
+      "population": 80,
+      "budget": 12000,
+      "extra": {}
+    },
+    "methods": {
+      "MOEDA_DIAG": {
+        "runs": 360,
+        "feasible_runs": 109,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 109,
+        "available_feasible_objective_representatives": 109
+      },
+      "RANDOM": {
+        "runs": 360,
+        "feasible_runs": 52,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 52,
+        "available_feasible_objective_representatives": 52
+      },
+      "MOEDA": {
+        "runs": 360,
+        "feasible_runs": 96,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 96,
+        "available_feasible_objective_representatives": 96
+      },
+      "ASTAR_STATIC_NSGA2": {
+        "runs": 360,
+        "feasible_runs": 296,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 296,
+        "available_feasible_objective_representatives": 296
+      },
+      "NSGA2": {
+        "runs": 360,
+        "feasible_runs": 270,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 270,
+        "available_feasible_objective_representatives": 270
+      }
+    },
+    "between_method_tests_applicability": "see_per_metric_paired_vessel_counts"
+  },
+  "3480a3713e5611f19e11": {
+    "configuration": {
+      "stage": "scaling",
+      "scenario": "waves",
+      "D": 120,
+      "population": 80,
+      "budget": 12000,
+      "extra": {}
+    },
+    "methods": {
+      "MOEDA": {
+        "runs": 360,
+        "feasible_runs": 90,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 90,
+        "available_feasible_objective_representatives": 90
+      },
+      "MOEDA_DIAG": {
+        "runs": 360,
+        "feasible_runs": 92,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 92,
+        "available_feasible_objective_representatives": 92
+      },
+      "RANDOM": {
+        "runs": 360,
+        "feasible_runs": 90,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 90,
+        "available_feasible_objective_representatives": 90
+      },
+      "NSGA2": {
+        "runs": 360,
+        "feasible_runs": 199,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 199,
+        "available_feasible_objective_representatives": 199
+      },
+      "ASTAR_STATIC_NSGA2": {
+        "runs": 360,
+        "feasible_runs": 210,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 210,
+        "available_feasible_objective_representatives": 210
+      }
+    },
+    "between_method_tests_applicability": "see_per_metric_paired_vessel_counts"
+  },
+  "119037181243f7df86a7": {
+    "configuration": {
+      "stage": "scaling",
+      "scenario": "waves",
+      "D": 160,
+      "population": 80,
+      "budget": 12000,
+      "extra": {}
+    },
+    "methods": {
+      "NSGA2": {
+        "runs": 360,
+        "feasible_runs": 171,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 171,
+        "available_feasible_objective_representatives": 171
+      },
+      "ASTAR_STATIC_NSGA2": {
+        "runs": 360,
+        "feasible_runs": 178,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 178,
+        "available_feasible_objective_representatives": 178
+      },
+      "MOEDA_DIAG": {
+        "runs": 360,
+        "feasible_runs": 91,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 91,
+        "available_feasible_objective_representatives": 91
+      },
+      "RANDOM": {
+        "runs": 360,
+        "feasible_runs": 90,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 90,
+        "available_feasible_objective_representatives": 90
+      },
+      "MOEDA": {
+        "runs": 360,
+        "feasible_runs": 90,
+        "available_final_hv": 360,
+        "available_final_igd_plus": 90,
+        "available_feasible_objective_representatives": 90
+      }
+    },
+    "between_method_tests_applicability": "see_per_metric_paired_vessel_counts"
+  },
+  "e360411f3100aa79976c": {
+    "configuration": {
+      "stage": "sensitivity_budget",
+      "scenario": "full",
+      "D": 80,
+      "population": 80,
+      "budget": 12000,
+      "extra": {}
+    },
+    "methods": {
+      "MOEDA": {
+        "runs": 60,
+        "feasible_runs": 15,
+        "available_final_hv": 60,
+        "available_final_igd_plus": 15,
+        "available_feasible_objective_representatives": 15
+      }
+    },
+    "between_method_tests_applicability": "single_method_not_applicable"
+  },
+  "56a1095b238d99ceef7d": {
+    "configuration": {
+      "stage": "sensitivity_budget",
+      "scenario": "full",
+      "D": 80,
+      "population": 80,
+      "budget": 6000,
+      "extra": {}
+    },
+    "methods": {
+      "MOEDA": {
+        "runs": 60,
+        "feasible_runs": 15,
+        "available_final_hv": 60,
+        "available_final_igd_plus": 15,
+        "available_feasible_objective_representatives": 15
+      }
+    },
+    "between_method_tests_applicability": "single_method_not_applicable"
+  },
+  "71405ec47055e4b2c4a5": {
+    "configuration": {
+      "stage": "sensitivity_budget",
+      "scenario": "full",
+      "D": 80,
+      "population": 80,
+      "budget": 18000,
+      "extra": {}
+    },
+    "methods": {
+      "MOEDA": {
+        "runs": 60,
+        "feasible_runs": 15,
+        "available_final_hv": 60,
+        "available_final_igd_plus": 15,
+        "available_feasible_objective_representatives": 15
+      }
+    },
+    "between_method_tests_applicability": "single_method_not_applicable"
+  },
+  "b0206013d1df0d61a45e": {
+    "configuration": {
+      "stage": "sensitivity_elites",
+      "scenario": "full",
+      "D": 80,
+      "population": 80,
+      "budget": 12000,
+      "extra": {
+        "elite_ratio": 0.15
+      }
+    },
+    "methods": {
+      "MOEDA": {
+        "runs": 60,
+        "feasible_runs": 15,
+        "available_final_hv": 60,
+        "available_final_igd_plus": 15,
+        "available_feasible_objective_representatives": 15
+      }
+    },
+    "between_method_tests_applicability": "single_method_not_applicable"
+  },
+  "7aaead3c9f0654a3bf09": {
+    "configuration": {
+      "stage": "sensitivity_elites",
+      "scenario": "full",
+      "D": 80,
+      "population": 80,
+      "budget": 12000,
+      "extra": {
+        "elite_ratio": 0.35
+      }
+    },
+    "methods": {
+      "MOEDA": {
+        "runs": 60,
+        "feasible_runs": 15,
+        "available_final_hv": 60,
+        "available_final_igd_plus": 15,
+        "available_feasible_objective_representatives": 15
+      }
+    },
+    "between_method_tests_applicability": "single_method_not_applicable"
+  },
+  "25f93a9c76a10ae90e3d": {
+    "configuration": {
+      "stage": "sensitivity_elites",
+      "scenario": "full",
+      "D": 80,
+      "population": 80,
+      "budget": 12000,
+      "extra": {
+        "elite_ratio": 0.25
+      }
+    },
+    "methods": {
+      "MOEDA": {
+        "runs": 60,
+        "feasible_runs": 15,
+        "available_final_hv": 60,
+        "available_final_igd_plus": 15,
+        "available_feasible_objective_representatives": 15
+      }
+    },
+    "between_method_tests_applicability": "single_method_not_applicable"
+  },
+  "7e42e2a6265bcbb0ad31": {
+    "configuration": {
+      "stage": "sensitivity_nomoto_K_per_s",
+      "scenario": "full",
+      "D": 80,
+      "population": 80,
+      "budget": 12000,
+      "extra": {
+        "nomoto_K_per_s": 0.005
+      }
+    },
+    "methods": {
+      "MOEDA": {
+        "runs": 60,
+        "feasible_runs": 20,
+        "available_final_hv": 60,
+        "available_final_igd_plus": 20,
+        "available_feasible_objective_representatives": 20
+      }
+    },
+    "between_method_tests_applicability": "single_method_not_applicable"
+  },
+  "fd01342bd84a258969c6": {
+    "configuration": {
+      "stage": "sensitivity_nomoto_K_per_s",
+      "scenario": "full",
+      "D": 80,
+      "population": 80,
+      "budget": 12000,
+      "extra": {
+        "nomoto_K_per_s": 0.01
+      }
+    },
+    "methods": {
+      "MOEDA": {
+        "runs": 60,
+        "feasible_runs": 15,
+        "available_final_hv": 60,
+        "available_final_igd_plus": 15,
+        "available_feasible_objective_representatives": 15
+      }
+    },
+    "between_method_tests_applicability": "single_method_not_applicable"
+  },
+  "e3f20d48c1940c56fb5a": {
+    "configuration": {
+      "stage": "sensitivity_nomoto_K_per_s",
+      "scenario": "full",
+      "D": 80,
+      "population": 80,
+      "budget": 12000,
+      "extra": {
+        "nomoto_K_per_s": 0.02
+      }
+    },
+    "methods": {
+      "MOEDA": {
+        "runs": 60,
+        "feasible_runs": 14,
+        "available_final_hv": 60,
+        "available_final_igd_plus": 14,
+        "available_feasible_objective_representatives": 14
+      }
+    },
+    "between_method_tests_applicability": "single_method_not_applicable"
+  },
+  "e89aa21728c78808c3f1": {
+    "configuration": {
+      "stage": "sensitivity_nomoto_T_s",
+      "scenario": "full",
+      "D": 80,
+      "population": 80,
+      "budget": 12000,
+      "extra": {
+        "nomoto_T_s": 45
+      }
+    },
+    "methods": {
+      "MOEDA": {
+        "runs": 60,
+        "feasible_runs": 15,
+        "available_final_hv": 60,
+        "available_final_igd_plus": 15,
+        "available_feasible_objective_representatives": 15
+      }
+    },
+    "between_method_tests_applicability": "single_method_not_applicable"
+  },
+  "7fd840bf748dbbcf624d": {
+    "configuration": {
+      "stage": "sensitivity_nomoto_T_s",
+      "scenario": "full",
+      "D": 80,
+      "population": 80,
+      "budget": 12000,
+      "extra": {
+        "nomoto_T_s": 90
+      }
+    },
+    "methods": {
+      "MOEDA": {
+        "runs": 60,
+        "feasible_runs": 15,
+        "available_final_hv": 60,
+        "available_final_igd_plus": 15,
+        "available_feasible_objective_representatives": 15
+      }
+    },
+    "between_method_tests_applicability": "single_method_not_applicable"
+  },
+  "a639b0fb66d5f0e3a5fd": {
+    "configuration": {
+      "stage": "sensitivity_nomoto_T_s",
+      "scenario": "full",
+      "D": 80,
+      "population": 80,
+      "budget": 12000,
+      "extra": {
+        "nomoto_T_s": 180
+      }
+    },
+    "methods": {
+      "MOEDA": {
+        "runs": 60,
+        "feasible_runs": 15,
+        "available_final_hv": 60,
+        "available_final_igd_plus": 15,
+        "available_feasible_objective_representatives": 15
+      }
+    },
+    "between_method_tests_applicability": "single_method_not_applicable"
+  },
+  "2aeac8ba5b5ee2e89c7c": {
+    "configuration": {
+      "stage": "sensitivity_population",
+      "scenario": "full",
+      "D": 80,
+      "population": 80,
+      "budget": 12000,
+      "extra": {}
+    },
+    "methods": {
+      "MOEDA": {
+        "runs": 60,
+        "feasible_runs": 15,
+        "available_final_hv": 60,
+        "available_final_igd_plus": 15,
+        "available_feasible_objective_representatives": 15
+      }
+    },
+    "between_method_tests_applicability": "single_method_not_applicable"
+  },
+  "6c2eb0f9e6a62f41d2c1": {
+    "configuration": {
+      "stage": "sensitivity_population",
+      "scenario": "full",
+      "D": 80,
+      "population": 40,
+      "budget": 12000,
+      "extra": {}
+    },
+    "methods": {
+      "MOEDA": {
+        "runs": 60,
+        "feasible_runs": 15,
+        "available_final_hv": 60,
+        "available_final_igd_plus": 15,
+        "available_feasible_objective_representatives": 15
+      }
+    },
+    "between_method_tests_applicability": "single_method_not_applicable"
+  },
+  "f93e99f0b6f8b5670e50": {
+    "configuration": {
+      "stage": "sensitivity_population",
+      "scenario": "full",
+      "D": 80,
+      "population": 120,
+      "budget": 12000,
+      "extra": {}
+    },
+    "methods": {
+      "MOEDA": {
+        "runs": 60,
+        "feasible_runs": 15,
+        "available_final_hv": 60,
+        "available_final_igd_plus": 15,
+        "available_feasible_objective_representatives": 15
+      }
+    },
+    "between_method_tests_applicability": "single_method_not_applicable"
+  }
+}

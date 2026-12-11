@@ -1,0 +1,292 @@
+{
+  "0099c6fcade764a2657d": {
+    "stage": "scaling",
+    "scenario": "waves",
+    "D": 80,
+    "population": 80,
+    "budget": 12000,
+    "extra": {}
+  },
+  "9466811c64606add0e2b": {
+    "stage": "scaling",
+    "scenario": "full",
+    "D": 80,
+    "population": 80,
+    "budget": 12000,
+    "extra": {}
+  },
+  "0632195e189af8cdb731": {
+    "stage": "scaling",
+    "scenario": "currents",
+    "D": 120,
+    "population": 80,
+    "budget": 12000,
+    "extra": {}
+  },
+  "541b7069dd4eab426496": {
+    "stage": "scaling",
+    "scenario": "waves",
+    "D": 40,
+    "population": 80,
+    "budget": 12000,
+    "extra": {}
+  },
+  "9b30efddd3faf02bd971": {
+    "stage": "scaling",
+    "scenario": "currents",
+    "D": 40,
+    "population": 80,
+    "budget": 12000,
+    "extra": {}
+  },
+  "fcd8d7bc8924dc0f824f": {
+    "stage": "scaling",
+    "scenario": "full",
+    "D": 160,
+    "population": 80,
+    "budget": 12000,
+    "extra": {}
+  },
+  "b554aa466ce437ac4368": {
+    "stage": "scaling",
+    "scenario": "currents",
+    "D": 160,
+    "population": 80,
+    "budget": 12000,
+    "extra": {}
+  },
+  "5f04f1407e05eb2554f9": {
+    "stage": "scaling",
+    "scenario": "currents",
+    "D": 20,
+    "population": 80,
+    "budget": 12000,
+    "extra": {}
+  },
+  "33153496aa24c97a6dc8": {
+    "stage": "scaling",
+    "scenario": "currents",
+    "D": 80,
+    "population": 80,
+    "budget": 12000,
+    "extra": {}
+  },
+  "76d25f9dd1d9aa9da6f5": {
+    "stage": "scaling",
+    "scenario": "waves",
+    "D": 20,
+    "population": 80,
+    "budget": 12000,
+    "extra": {}
+  },
+  "9a3d088f69d71fafdceb": {
+    "stage": "scaling",
+    "scenario": "full",
+    "D": 40,
+    "population": 80,
+    "budget": 12000,
+    "extra": {}
+  },
+  "b075a5ebc0cf25701411": {
+    "stage": "scaling",
+    "scenario": "full",
+    "D": 120,
+    "population": 80,
+    "budget": 12000,
+    "extra": {}
+  },
+  "399f6f31ed534cb8c4e5": {
+    "stage": "scaling",
+    "scenario": "full",
+    "D": 20,
+    "population": 80,
+    "budget": 12000,
+    "extra": {}
+  },
+  "3480a3713e5611f19e11": {
+    "stage": "scaling",
+    "scenario": "waves",
+    "D": 120,
+    "population": 80,
+    "budget": 12000,
+    "extra": {}
+  },
+  "e360411f3100aa79976c": {
+    "stage": "sensitivity_budget",
+    "scenario": "full",
+    "D": 80,
+    "population": 80,
+    "budget": 12000,
+    "extra": {}
+  },
+  "9b9cdb9355964db115bf": {
+    "stage": "main",
+    "scenario": "full",
+    "D": 80,
+    "population": 80,
+    "budget": 12000,
+    "extra": {}
+  },
+  "119037181243f7df86a7": {
+    "stage": "scaling",
+    "scenario": "waves",
+    "D": 160,
+    "population": 80,
+    "budget": 12000,
+    "extra": {}
+  },
+  "542d779e0d772f54fb69": {
+    "stage": "main",
+    "scenario": "currents",
+    "D": 80,
+    "population": 80,
+    "budget": 12000,
+    "extra": {}
+  },
+  "b0206013d1df0d61a45e": {
+    "stage": "sensitivity_elites",
+    "scenario": "full",
+    "D": 80,
+    "population": 80,
+    "budget": 12000,
+    "extra": {
+      "elite_ratio": 0.15
+    }
+  },
+  "de11dc3b0a886ccf5eef": {
+    "stage": "main",
+    "scenario": "waves",
+    "D": 80,
+    "population": 80,
+    "budget": 12000,
+    "extra": {}
+  },
+  "b778f078677a5b6e9d0b": {
+    "stage": "ablation",
+    "scenario": "full",
+    "D": 80,
+    "population": 80,
+    "budget": 12000,
+    "extra": {}
+  },
+  "7aaead3c9f0654a3bf09": {
+    "stage": "sensitivity_elites",
+    "scenario": "full",
+    "D": 80,
+    "population": 80,
+    "budget": 12000,
+    "extra": {
+      "elite_ratio": 0.35
+    }
+  },
+  "2aeac8ba5b5ee2e89c7c": {
+    "stage": "sensitivity_population",
+    "scenario": "full",
+    "D": 80,
+    "population": 80,
+    "budget": 12000,
+    "extra": {}
+  },
+  "7e42e2a6265bcbb0ad31": {
+    "stage": "sensitivity_nomoto_K_per_s",
+    "scenario": "full",
+    "D": 80,
+    "population": 80,
+    "budget": 12000,
+    "extra": {
+      "nomoto_K_per_s": 0.005
+    }
+  },
+  "56a1095b238d99ceef7d": {
+    "stage": "sensitivity_budget",
+    "scenario": "full",
+    "D": 80,
+    "population": 80,
+    "budget": 6000,
+    "extra": {}
+  },
+  "fd01342bd84a258969c6": {
+    "stage": "sensitivity_nomoto_K_per_s",
+    "scenario": "full",
+    "D": 80,
+    "population": 80,
+    "budget": 12000,
+    "extra": {
+      "nomoto_K_per_s": 0.01
+    }
+  },
+  "e89aa21728c78808c3f1": {
+    "stage": "sensitivity_nomoto_T_s",
+    "scenario": "full",
+    "D": 80,
+    "population": 80,
+    "budget": 12000,
+    "extra": {
+      "nomoto_T_s": 45
+    }
+  },
+  "25f93a9c76a10ae90e3d": {
+    "stage": "sensitivity_elites",
+    "scenario": "full",
+    "D": 80,
+    "population": 80,
+    "budget": 12000,
+    "extra": {
+      "elite_ratio": 0.25
+    }
+  },
+  "e3f20d48c1940c56fb5a": {
+    "stage": "sensitivity_nomoto_K_per_s",
+    "scenario": "full",
+    "D": 80,
+    "population": 80,
+    "budget": 12000,
+    "extra": {
+      "nomoto_K_per_s": 0.02
+    }
+  },
+  "7fd840bf748dbbcf624d": {
+    "stage": "sensitivity_nomoto_T_s",
+    "scenario": "full",
+    "D": 80,
+    "population": 80,
+    "budget": 12000,
+    "extra": {
+      "nomoto_T_s": 90
+    }
+  },
+  "71405ec47055e4b2c4a5": {
+    "stage": "sensitivity_budget",
+    "scenario": "full",
+    "D": 80,
+    "population": 80,
+    "budget": 18000,
+    "extra": {}
+  },
+  "a639b0fb66d5f0e3a5fd": {
+    "stage": "sensitivity_nomoto_T_s",
+    "scenario": "full",
+    "D": 80,
+    "population": 80,
+    "budget": 12000,
+    "extra": {
+      "nomoto_T_s": 180
+    }
+  },
+  "6c2eb0f9e6a62f41d2c1": {
+    "stage": "sensitivity_population",
+    "scenario": "full",
+    "D": 80,
+    "population": 40,
+    "budget": 12000,
+    "extra": {}
+  },
+  "f93e99f0b6f8b5670e50": {
+    "stage": "sensitivity_population",
+    "scenario": "full",
+    "D": 80,
+    "population": 120,
+    "budget": 12000,
+    "extra": {}
+  }
+}

@@ -1,0 +1,6305 @@
+{
+  "hash": "66d9e0ae903a10b4842d3762a23bd6e8d20938b1ec7d027ddbd2af126ec12709",
+  "nominal": [
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": 0.5172838706931903,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": 0.9532318962225291,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": 0.5945568598010631,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": 0.950678484733276,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": 0.731399613030989,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": 0.9576465805656897,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": 0.5758369490875961,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": 0.9552486910158883,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": 0.6504145250351604,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": 0.9459965489403271,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": 0.6007823546744131,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": 0.9571134027833049,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": 0.7378233724394626,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": 0.9563591667906715,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": 0.451348358003454,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": 0.9523581960021125,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": 0.5737924942105197,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": 0.9638188333548254,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": 0.593949246955259,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_212536000_1770284193",
+      "date": "2026-02-05",
+      "hv": 0.9488715745009654,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": 0.9494651330751777,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": 1.119806220638414,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": 0.9304552604452607,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": 1.11088871426957,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": 1.0892761095747558,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": 1.121077686128346,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": 0.8070932456533524,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": 1.1200063530048976,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": 0.9082817976463122,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": 1.1235192004116104,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": 1.0149029379014691,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": 1.12747464787686,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": 0.9628442206363246,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": 1.1086567615814635,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": 0.8087977767478464,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": 1.1171932883280893,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": 0.8124141570016772,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": 1.1184350551415236,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": 0.7217212750652813,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_244813000_1770326914",
+      "date": "2026-02-05",
+      "hv": 1.114623529243609,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": 0.7404962375489599,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": 1.0176429932994426,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": 0.6702422825716927,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": 1.008847755534118,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": 0.6858686344209826,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": 1.0065474639184238,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": 0.5638409321575849,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": 1.006546706100624,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": 0.7064651483831316,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": 1.0123353897408998,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": 0.9346172861924915,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": 1.0112653715742073,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": 0.5305277677738452,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": 1.0122010318299879,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": 0.4836303709435429,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": 1.0175650224757267,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": 0.7504741363422539,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": 1.0114398005877765,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": 0.5385788475182619,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_257076220_1769967971",
+      "date": "2026-02-01",
+      "hv": 1.0143467303824873,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": 0.588065543108026,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": 1.0085553291408313,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": 0.4705326633751537,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": 1.0076108713047633,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": 0.7156597729966603,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": 1.0035195776944905,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": 0.66614321935533,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": 1.021689214263243,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": 0.5551312544563367,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": 1.0092700940092783,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": 0.625640995846548,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": 1.0122536222690068,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": 0.7735975649526147,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": 1.0090000938366472,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": 0.5919805903170919,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": 1.0170885130631069,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": 0.47657272904822695,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": 1.0017204326851867,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": 0.6561890150166051,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_255806250_1769979818",
+      "date": "2026-02-01",
+      "hv": 1.0128038523265777,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": 0.8295083835108696,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": 1.103276898166634,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": 1.022942065037234,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": 1.1176431451167386,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": 0.7992579050505139,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": 1.122937362507392,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": 0.943478777936329,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": 1.1107730025184868,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": 0.8793549055128477,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": 1.1103155047630606,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": 0.9018271328336149,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": 1.112910360142435,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": 1.0568322429314927,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": 1.1058506278513904,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": 0.7736582062698321,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": 1.1069622801311811,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": 0.8395326967609802,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": 1.1046725401866726,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": 0.8361895156203797,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_230673000_1769990684",
+      "date": "2026-02-02",
+      "hv": 1.108310160920884,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": 0.6161687744817039,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": 0.9066466600016359,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": 0.6602133948494584,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": 0.907200217595184,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": 0.6699870871005181,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": 0.9020118534279308,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": 0.5054590677559169,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": 0.9092593588132387,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": 0.589461723018382,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": 0.9114294086237151,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": 0.4221901432732238,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": 0.9007633984110178,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": 0.5761319196442752,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": 0.8965652265377615,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": 0.5186686269855972,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": 0.9096497234889904,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": 0.5569628526170971,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": 0.9091030933706141,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": 0.5315426791641981,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_538010142_1770176017",
+      "date": "2026-02-04",
+      "hv": 0.8962509023719232,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": 0.7548515871418182,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": 1.0842765298243628,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": 0.6750372245400164,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": 1.076016930533618,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": 0.9075331770691524,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": 1.088999261886403,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": 0.8354803676899407,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": 1.0757085328193174,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": 0.6110519419129379,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": 1.085949537986456,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": 0.7908805251611559,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": 1.0805117622963287,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": 1.0167483863990663,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": 1.0912546168441464,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": 0.7632686461803487,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": 1.087683261659844,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": 0.5971725203257131,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": 1.0720915028795819,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": 0.8465608211359023,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_212882000_1769958389",
+      "date": "2026-02-01",
+      "hv": 1.0775252760547693,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": 0.420476651759975,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": 0.8444687058542377,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": 0.5562233243743532,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": 0.8693323229455324,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": 0.5382315821025405,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": 0.8300451703199743,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": 0.4530552861740865,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": 0.8598599614744264,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": 0.4900969810333262,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": 0.8530258510807505,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": 0.7121390580710805,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": 0.8727804516176202,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": 0.40355125148640786,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": 0.8656552732742427,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": 0.6874564202861458,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": 0.8571594478741279,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": 0.44955151860730375,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": 0.8550822278167426,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": 0.5493103620088269,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_255915983_1770225034",
+      "date": "2026-02-04",
+      "hv": 0.8491466881421735,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": 0.7784928065777805,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": 1.1230408407609895,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": 0.9766477919803076,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": 1.1187004666030402,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": 0.966814273126483,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": 1.111900733081408,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": 0.7608329028783563,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": 1.1222780554874527,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": 0.8941848222678022,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": 1.1138776695448103,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": 1.0034278863618225,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": 1.1193277250483595,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": 0.97312382732765,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": 1.1078356979703194,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": 0.9201254467044718,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": 1.109504048990467,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": 0.679134915947847,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": 1.1173443861131689,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": 0.8943159757440831,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_219034365_1770086678",
+      "date": "2026-02-03",
+      "hv": 1.0947637914218833,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": 0.4089479426757713,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": 1.0083988179243497,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": 0.8802555365338209,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": 1.0026419986617765,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": 0.6295972380172595,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": 0.9988952058316397,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": 0.4956677153936911,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": 1.0088071400339569,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": 0.6121275069410854,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": 0.9779678871436965,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": 0.6608191295038406,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": 1.0094668350189422,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": 0.9227511758722627,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": 1.0008473487024743,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": 0.5687333020438206,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": 1.0048815599052474,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": 0.6811847895577638,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": 0.995281916897873,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": 0.47008794400418163,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_258003290_1769969658",
+      "date": "2026-02-01",
+      "hv": 0.9923473499901314,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": 0.5286687087708629,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": 0.9902763172641285,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": 0.4770997417109367,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": 0.9941795491310488,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": 0.37677487907066476,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": 0.9863727626924335,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": 0.4985142137185102,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": 0.9938656538893762,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": 0.43399167857833937,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": 0.984903258725903,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": 0.49337618231532626,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": 1.00273710239677,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": 0.6128013593952291,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": 0.9951711582976327,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": 0.7970779114795917,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": 0.9999463365413745,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": 0.399679332435561,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": 0.9851280053669261,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": 0.5645575200804275,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_304936000_1770197553",
+      "date": "2026-02-04",
+      "hv": 0.9896072364012742,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": 0.7902892939473161,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": 1.0229139349680605,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": 0.671461520418073,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": 1.0167381946033598,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": 0.7339643670698103,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": 1.0077099465667947,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": 0.6628551221537853,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": 1.0199386769357972,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": 0.6739055689000795,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": 0.9982640935804733,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": 0.7655884510498103,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": 1.0103799972607612,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": 0.8572949395882586,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": 1.0048261558720215,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": 0.6922015228639677,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": 1.0135407897629385,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": 0.6992826531906722,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": 1.0006021931923386,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": 0.7563185120554825,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_255805594_1770110569",
+      "date": "2026-02-03",
+      "hv": 1.0187186467637028,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": 0.8038293394623215,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": 1.0042227480943553,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": 0.5646064331383598,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": 1.0165835669070236,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": 0.5632039846043521,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": 0.9928072010725754,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": 0.5222801235224693,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": 1.0054140431468808,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": 0.5287755451906841,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": 1.0037089102307404,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": 0.47871384327603034,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": 1.0134959977222868,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": 0.6208682867481103,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": 1.0099835556300405,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": 0.554566443728838,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": 1.0020524150298622,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": 0.6705389112324263,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": 1.0172325026753646,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": 0.7924903091257572,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_305511000_1770110049",
+      "date": "2026-02-03",
+      "hv": 1.012383122287103,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": 0.6337765571520029,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": 1.0931249793123834,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": 0.8081304949715099,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": 1.0842608966774494,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": 0.8197932397641519,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": 1.086550700254557,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": 0.8809139200458183,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": 1.0926173803297068,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": 0.7040368670093949,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": 1.0852619334742406,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": 0.866694768389611,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": 1.0881897735801689,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": 0.7472346097691386,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": 1.0751865803575402,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": 0.9466049129663129,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": 1.100988093306778,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": 0.9277023923602834,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": 1.093968435555645,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": 0.8374884098503227,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_212179000_1770024611",
+      "date": "2026-02-02",
+      "hv": 1.0880988160418998,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": 0.6364490934941821,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": 0.9476665607820624,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": 0.4224258434293368,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": 0.9472149954587427,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": 0.48487868925817473,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": 0.9607158965298375,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": 0.44582562180510016,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": 0.9364737781719967,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": 0.6114087272215203,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": 0.9439350865519812,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": 0.536434119143613,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": 0.952885734769254,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": 0.4400848507472766,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": 0.9490808988722668,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": 0.5996374367621765,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": 0.9503486685084899,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": 0.6550539002583423,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": 0.9354684845550503,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": 0.6551172542549081,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_304050000_1770269761",
+      "date": "2026-02-05",
+      "hv": 0.9461849533227301,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": 0.7101845397275198,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": 0.9823313070446437,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": 0.4041341355822616,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": 0.992884793686078,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": 0.7436413872096808,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": 0.9916764093060638,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": 0.5625386754738023,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": 0.9895217900553415,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": 0.4331103211630052,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": 0.9951647670727325,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": 0.5578783537867639,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": 0.998258866707358,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": 0.39314224746136883,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": 0.9942416739774012,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": 0.4811137613586862,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": 0.9968764658300734,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": 0.4200147233756631,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": 0.9418823667858491,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": 0.5994093943163924,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_215375000_1770212492",
+      "date": "2026-02-04",
+      "hv": 0.9804140019128208,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": 0.5081818830940446,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": 1.0045987822201605,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": 0.43246303841973804,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": 1.0056007698200602,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": 0.7874722638283369,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": 1.0096411111864738,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": 0.5824111930896696,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": 1.0096996095455584,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": 0.5597205265917649,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": 1.00802395693672,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": 0.6486002005201505,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": 1.0106700621795837,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": 0.7081695932608175,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": 1.0065593057132607,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": 0.5692595423034008,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": 1.0050260233138255,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": 0.6587418165530211,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": 1.0125311306863054,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": 0.6591321189322619,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_215064000_1770243068",
+      "date": "2026-02-04",
+      "hv": 1.0021867710829888,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": 0.4990618375920365,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": 0.911650260196401,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": 0.696749640146681,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": 0.9174093326663012,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": 0.4115523067651102,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": 0.9090570145946687,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": 0.7104453687719409,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": 0.9123324743381643,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": 0.49229364353608474,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": 0.9113463237726059,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": 0.0,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": 0.9195863258576089,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": 0.4463668859985366,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": 0.9024542597920939,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": 0.5401641018737523,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": 0.9152518828152383,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": 0.3925857356020682,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": 0.91421233451014,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": 0.6139629026100496,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_314001147_1770150026",
+      "date": "2026-02-03",
+      "hv": 0.922026877883689,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": 0.7277278603962113,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": 0.9394698925745976,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": 0.5832337873827178,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": 0.9504901817665797,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": 0.5980471567235721,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": 0.9126115811863198,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": 0.6785185812661774,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": 0.9461036653946717,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": 0.5079216925416415,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": 0.9404493778876957,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": 0.7112302691470885,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": 0.9449949795387411,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": 0.4290445918886701,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": 0.9423141113112272,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": 0.4634784932678365,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": 0.9395733646219856,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": 0.4784304756833932,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": 0.9397349402036355,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": 0.760079864805788,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_538010363_1769979584",
+      "date": "2026-02-01",
+      "hv": 0.9366082054127347,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": 0.8953064962020449,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": 1.1044912180798834,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": 0.9368641192611925,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": 1.11198554746683,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": 1.0696489111214118,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": 1.1086901210052975,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": 1.0435278417326912,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": 1.105312505102497,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": 0.9073572895964679,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": 1.1146339637899116,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": 0.999879788162444,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": 1.1241967035062612,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": 0.9048712676774792,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": 1.1046972659264847,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": 0.8065701645305897,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": 1.1045925835527175,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": 0.892879020212332,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": 1.1174105313356701,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": 0.8699841891281352,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_219030184_1770117813",
+      "date": "2026-02-03",
+      "hv": 1.1167978938413181,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": 0.8121419712375367,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": 1.1005287480151147,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": 0.8933382394518335,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": 1.0924893173078134,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": 0.8893938226643644,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": 1.0982254086903687,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": 1.0177166261241903,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": 1.1031528601011122,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": 0.6400329630522442,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": 1.0994447330824155,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": 0.9034665540742383,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": 1.0907431772134768,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": 0.788088330820766,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": 1.0989884079563468,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": 0.8883202058465453,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": 1.0974261666560134,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": 0.8557416665582782,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": 1.0985203783195323,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": 0.8447241001996452,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_244063000_1770123466",
+      "date": "2026-02-03",
+      "hv": 1.1016175368952266,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": 0.6138936554200923,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": 0.9556896026776321,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": 0.6554651765894015,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": 0.9576732194435266,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": 0.6729436285799406,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": 0.9494393804471715,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": 0.579251494801098,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": 0.9710217498001616,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": 0.45227048462902814,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": 0.9650229850490991,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": 0.5892208996140218,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": 0.9637687283210074,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": 0.6830830570715312,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": 0.9681131021359128,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": 0.6371861630864794,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": 0.9640926291173653,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": 0.7117599058409788,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": 0.9705631329875201,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": 0.5749056823898867,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_538008273_1770079548",
+      "date": "2026-02-03",
+      "hv": 0.9740523068286255,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": 0.5453216610237731,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": 1.0081710202515506,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": 0.5977446843075751,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": 1.0163399464494907,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": 0.4911673736628363,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": 0.9982769595780622,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": 0.6464532799168013,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": 1.008665778042978,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": 0.5960363449270122,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": 1.0079420512096746,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": 0.5698647393436402,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": 1.0170079379833743,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": 0.5825321962940682,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": 1.0062667107335532,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": 0.7345931672863449,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": 1.0167937126276723,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": 0.46044232836216514,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": 1.012948887908339,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": 0.48335464968218994,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_230663000_1770301098",
+      "date": "2026-02-05",
+      "hv": 1.007595234833987,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": 0.46244036877027,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": 0.9961902435191978,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": 0.5774407087530403,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": 0.9904101260811435,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": 0.5862706874288199,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": 0.9943681509090563,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": 0.4412692545577247,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": 0.9984807758162688,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": 0.6450847782142296,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": 1.0059454684879636,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": 0.7457851806485335,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": 1.0079103415603214,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": 0.6584446215504529,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": 0.9919735006144714,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": 0.6205951273218525,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": 1.008475205062034,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": 0.4932881426440603,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": 0.9955494812744309,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": 0.7890157852633255,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_236339000_1770201157",
+      "date": "2026-02-04",
+      "hv": 1.0064778061449144,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": 0.534568549924372,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": 1.009327903841472,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": 0.4607553397134419,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": 0.9954171557252881,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": 0.7712056603002412,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": 1.0051560036786469,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": 0.6683902511823475,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": 1.0036086410149958,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": 0.6841779226590946,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": 1.0077551289767657,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": 0.5035905774508804,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": 0.9782446018510973,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": 0.6081965011710311,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": 1.0082646165729063,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": 0.44333703909256394,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": 0.9951215199679192,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": 0.5513213428383337,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": 1.0036122389872344,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": 0.5643260724630349,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_266266000_1770118546",
+      "date": "2026-02-03",
+      "hv": 1.013261326480506,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": 0.6416195330716243,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": 0.9852739569239938,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": 0.7262989976024601,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": 0.9933116648908566,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": 0.6430872111082917,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": 0.9834679228990619,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": 0.7524112720178153,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": 0.9954660650790539,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": 0.7963414893622013,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": 0.9954050274585585,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": 0.7487224823358816,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": 1.0054353336546011,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": 0.7729705048959481,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": 0.985528825399309,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": 0.7194214080564006,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": 0.9902809727484504,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": 0.7761165593130903,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": 1.001311705069913,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": 0.5836542444528092,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_209239000_1770118971",
+      "date": "2026-02-03",
+      "hv": 0.9736888519905169,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": 0.6070514751146303,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": 0.9773361748337037,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": 0.40171034056063387,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": 0.979634225851146,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": 0.610883890543985,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": 0.9778178007067715,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": 0.6490932383612578,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": 0.9720529612653791,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": 0.5859126881305862,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": 0.9686712009301127,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": 0.4838820829471668,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": 0.9771088985167513,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": 0.5057363665919824,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": 0.9830359820228568,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": 0.6977099362876149,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": 0.9700362786736342,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": 0.5057803809078557,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": 0.9779902746103841,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": 0.40613837252542984,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_538008006_1770028251",
+      "date": "2026-02-02",
+      "hv": 0.9678236210108307,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": 0.5103636678866461,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": 1.0610076939757622,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": 0.8731046004303248,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": 1.0591605988862074,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": 0.6926373154790313,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": 1.048090611663976,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": 0.8346385428182111,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": 1.0602888916760935,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": 0.5679363023486741,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": 1.0584703085771432,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": 0.6327325733952668,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": 1.0592527803636385,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": 0.599397481602481,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": 1.0593494969767856,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": 0.6361744663380084,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": 1.0511261525845972,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": 0.6082860052170507,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": 1.0601699908870514,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": 0.8838791958304258,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_232031538_1770065121",
+      "date": "2026-02-02",
+      "hv": 1.064628599060489,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": 0.7494998393911221,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": 1.0469993994635374,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": 0.786528375570748,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": 1.0409393587925033,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": 0.5284826679654321,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": 1.0495586375274526,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": 0.7774888352141937,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": 1.036674409341302,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": 0.6485711716229863,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": 1.0379623966307348,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": 0.6006368796755662,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": 1.037384744303907,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": 0.6590701538695266,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": 1.0502549531651986,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": 0.7437783580895978,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": 1.0311045727961192,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": 0.6460651760503877,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": 1.0402226184748602,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": 0.6539977745873883,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_636018753_1770047912",
+      "date": "2026-02-02",
+      "hv": 1.040711989696983,
+      "method": "seeded_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": 0.4796508259241555,
+      "method": "random_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": 1.0067039978875318,
+      "method": "seeded_nsga2",
+      "restart": 0
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": 0.6396611326559932,
+      "method": "random_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": 1.0012508637645618,
+      "method": "seeded_nsga2",
+      "restart": 1
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": 0.4799744944690607,
+      "method": "random_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": 1.0040239644895634,
+      "method": "seeded_nsga2",
+      "restart": 2
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": 0.7166916716558566,
+      "method": "random_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": 0.997350411889298,
+      "method": "seeded_nsga2",
+      "restart": 3
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": 0.8102748801926096,
+      "method": "random_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": 0.9775981566320793,
+      "method": "seeded_nsga2",
+      "restart": 4
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": 0.6805722936829198,
+      "method": "random_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": 0.9979826423119834,
+      "method": "seeded_nsga2",
+      "restart": 5
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": 0.887506975613081,
+      "method": "random_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": 0.9929796266393511,
+      "method": "seeded_nsga2",
+      "restart": 6
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": 0.6932938798837838,
+      "method": "random_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": 0.9820341255337044,
+      "method": "seeded_nsga2",
+      "restart": 7
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": 0.6798987229127844,
+      "method": "random_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": 0.9778749857527972,
+      "method": "seeded_nsga2",
+      "restart": 8
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": 0.6008603445922777,
+      "method": "random_nsga2",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": null,
+      "method": "aco",
+      "restart": 9
+    },
+    {
+      "case_id": "dk_209151000_1770050009",
+      "date": "2026-02-02",
+      "hv": 0.9896985641450019,
+      "method": "seeded_nsga2",
+      "restart": 9
+    }
+  ]
+}

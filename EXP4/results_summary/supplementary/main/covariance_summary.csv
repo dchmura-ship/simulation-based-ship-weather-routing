@@ -1,0 +1,4 @@
+configuration_id,method,n_runs,n_updates,n_clusters,n_underdetermined_clusters,fallbacks,model_update_seconds_sum,regularization_min,regularization_max,fallback_fraction,underdetermined_fraction
+542d779e0d772f54fb69,MOEDA,360,53640,321840,321840,0,179.5209980988293,0.08,0.08,0.0,1.0
+9b9cdb9355964db115bf,MOEDA,360,53640,321840,321840,0,166.86910440132488,0.08,0.08,0.0,1.0
+de11dc3b0a886ccf5eef,MOEDA,360,53640,321840,321840,0,166.59284620007384,0.08,0.08,0.0,1.0

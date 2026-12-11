@@ -1,0 +1,278 @@
+{
+  "original_files_rehashed": 488,
+  "source_changes": [],
+  "copy_checksum_errors": [],
+  "privacy_flags": [
+    {
+      "file": "EXP4\\src\\reporting.py",
+      "flag": "email"
+    }
+  ],
+  "npz_inspection": [
+    {
+      "file": "EXP1\\analysis\\historical_stability_v6\\baseline_controls\\controls_currents_42.npz",
+      "arrays": {
+        "X": {
+          "shape": [
+            12,
+            80
+          ],
+          "dtype": "float64"
+        },
+        "F": {
+          "shape": [
+            12,
+            3
+          ],
+          "dtype": "float64"
+        },
+        "G": {
+          "shape": [
+            12,
+            2
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "file": "EXP1\\analysis\\historical_stability_v6\\baseline_controls\\controls_currents_43.npz",
+      "arrays": {
+        "X": {
+          "shape": [
+            12,
+            80
+          ],
+          "dtype": "float64"
+        },
+        "F": {
+          "shape": [
+            12,
+            3
+          ],
+          "dtype": "float64"
+        },
+        "G": {
+          "shape": [
+            12,
+            2
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "file": "EXP1\\analysis\\historical_stability_v6\\baseline_controls\\controls_currents_44.npz",
+      "arrays": {
+        "X": {
+          "shape": [
+            12,
+            80
+          ],
+          "dtype": "float64"
+        },
+        "F": {
+          "shape": [
+            12,
+            3
+          ],
+          "dtype": "float64"
+        },
+        "G": {
+          "shape": [
+            12,
+            2
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "file": "EXP1\\analysis\\historical_stability_v6\\baseline_controls\\controls_full_42.npz",
+      "arrays": {
+        "X": {
+          "shape": [
+            12,
+            80
+          ],
+          "dtype": "float64"
+        },
+        "F": {
+          "shape": [
+            12,
+            3
+          ],
+          "dtype": "float64"
+        },
+        "G": {
+          "shape": [
+            12,
+            2
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "file": "EXP1\\analysis\\historical_stability_v6\\baseline_controls\\controls_full_43.npz",
+      "arrays": {
+        "X": {
+          "shape": [
+            12,
+            80
+          ],
+          "dtype": "float64"
+        },
+        "F": {
+          "shape": [
+            12,
+            3
+          ],
+          "dtype": "float64"
+        },
+        "G": {
+          "shape": [
+            12,
+            2
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "file": "EXP1\\analysis\\historical_stability_v6\\baseline_controls\\controls_full_44.npz",
+      "arrays": {
+        "X": {
+          "shape": [
+            12,
+            80
+          ],
+          "dtype": "float64"
+        },
+        "F": {
+          "shape": [
+            12,
+            3
+          ],
+          "dtype": "float64"
+        },
+        "G": {
+          "shape": [
+            12,
+            2
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "file": "EXP1\\analysis\\historical_stability_v6\\baseline_controls\\controls_waves_42.npz",
+      "arrays": {
+        "X": {
+          "shape": [
+            12,
+            80
+          ],
+          "dtype": "float64"
+        },
+        "F": {
+          "shape": [
+            12,
+            3
+          ],
+          "dtype": "float64"
+        },
+        "G": {
+          "shape": [
+            12,
+            2
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "file": "EXP1\\analysis\\historical_stability_v6\\baseline_controls\\controls_waves_43.npz",
+      "arrays": {
+        "X": {
+          "shape": [
+            12,
+            80
+          ],
+          "dtype": "float64"
+        },
+        "F": {
+          "shape": [
+            12,
+            3
+          ],
+          "dtype": "float64"
+        },
+        "G": {
+          "shape": [
+            12,
+            2
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "file": "EXP1\\analysis\\historical_stability_v6\\baseline_controls\\controls_waves_44.npz",
+      "arrays": {
+        "X": {
+          "shape": [
+            12,
+            80
+          ],
+          "dtype": "float64"
+        },
+        "F": {
+          "shape": [
+            12,
+            3
+          ],
+          "dtype": "float64"
+        },
+        "G": {
+          "shape": [
+            12,
+            2
+          ],
+          "dtype": "float64"
+        }
+      }
+    }
+  ],
+  "EXP4_saved_table_comparisons": [
+    {
+      "file": "descriptive_statistics.csv",
+      "comparison": "passed"
+    },
+    {
+      "file": "ship_bootstrap_ci.csv",
+      "comparison": "passed"
+    },
+    {
+      "file": "paired_ship_hv_tests_holm.csv",
+      "comparison": "passed"
+    },
+    {
+      "file": "case_summary.csv",
+      "comparison": "passed"
+    }
+  ],
+  "figure_pngs_reviewed": 13,
+  "figure_review": "All 13 PNG panels visually reviewed in a contact sheet; labels/axes and legends legible; no clipping observed at overview scale. Individual PDF typography not independently rendered.",
+  "html_local_links_checked": 32,
+  "html_missing_links": [],
+  "no_optimizer_or_simulator_runs": true,
+  "privacy_flags_reviewed": [
+    {
+      "file": "EXP4/src/reporting.py",
+      "flag": "email",
+      "disposition": "False positive: normalized@np.array is matrix multiplication, not a contact address."
+    }
+  ],
+  "unresolved_privacy_flags": []
+}

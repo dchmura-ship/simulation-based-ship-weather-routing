@@ -1,0 +1,7 @@
+numpy>=2.0,<3
+pandas>=2.2,<4
+scipy>=1.13,<2
+xarray>=2024.10
+netCDF4>=1.7,<2
+matplotlib>=3.9,<4
+pymoo>=0.6.1,<0.7

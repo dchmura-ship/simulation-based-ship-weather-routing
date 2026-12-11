@@ -1,0 +1,30 @@
+{
+  "invocations": 1,
+  "measured_campaign_wall_seconds": 286578.40336739994,
+  "completed_runs": 32460,
+  "workers": [
+    6
+  ],
+  "run_hash": "2d0b83f090a81614ed21577b50d6533007bdb1aa957fd0056f5307397c7fbde4",
+  "measurement_scope": "Timed execute() interval after source/resume validation and plan preparation: includes process-pool startup, scheduling, completed-task serialization and pool shutdown. Excludes initial validation, data preparation, pilots, subsequent report generation and supplementary postprocessing.",
+  "exact_end_to_end_launcher_wall_time": null,
+  "exact_cpu_core_seconds": null,
+  "electricity_or_energy_consumption": null,
+  "historical_hardware_snapshot": null,
+  "thread_limits_in_source": {
+    "OMP_NUM_THREADS": 1,
+    "OPENBLAS_NUM_THREADS": 1,
+    "MKL_NUM_THREADS": 1,
+    "NUMEXPR_NUM_THREADS": 1,
+    "VECLIB_MAXIMUM_THREADS": 1
+  },
+  "measured_campaign_wall_hours": 79.60511204649998,
+  "sum_recorded_worker_seconds": 1713363.712066394,
+  "sum_recorded_simulator_seconds": 1671194.107616689,
+  "sum_recorded_model_seconds": 5431.326955358469,
+  "sum_recorded_callback_seconds": 1041.8548485303472,
+  "sum_recorded_graph_seconds": 69.92068710102467,
+  "max_recorded_process_peak_ram_mb": 535.81640625,
+  "worker_timer_scope": "Simulator construction plus run(); excludes result serialization. Wall timer includes serialization. Component timers are not additive to campaign wall time because workers overlap and model timing may overlap framework overhead.",
+  "peak_ram_scope": "Per-process lifetime peak working set sampled per task. Workers are reused; peaks are not isolated per-task memory and must not be summed as simultaneous campaign RAM."
+}

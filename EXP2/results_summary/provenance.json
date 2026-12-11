@@ -1,0 +1,26 @@
+{
+  "mode": "full",
+  "configuration_sha256": "a9fabef9f1490c1a88a2452e8a7ddd095041580f3e238d180861b2c24acae6ce",
+  "code_sha256": {
+    "exp2\\__init__.py": "c7dbf129a9c754fe1d07a4578dedbdb08304b7050c5ed62d3e44bf54844bc9f2",
+    "exp2\\checkpoints.py": "3ddd3b77027c617ed40c98e31a325658daf436b30d9114e2032f96fa6f431908",
+    "exp2\\common.py": "d06bcf11dcfbb957a07f8295a082d99124542e13b58cc4c479d1442639f7f965",
+    "exp2\\data.py": "f628991bf5f50dbb3a019f6a7b4a47ec5f99f9362bb5f96a4f105fd9d7556a80",
+    "exp2\\environment.py": "05a7c78758091c14466985952dcc1567ac6a9449631fb5876510cf6ab32d4290",
+    "exp2\\extended_report.py": "f5548fb193f3fb84e6861692ae40774bacf08a6e5724267d12049cdab5ca0a2c",
+    "exp2\\graph.py": "2d48e38284c4356aa683b68cca4ed4fb361ec0a24455aec6648ee4d140840d5a",
+    "exp2\\model.py": "12abf7465a737817083b863ab00128124259a0d2f598b55d11f62dc42e9e707d",
+    "exp2\\optimize.py": "4c127b93553915a1067b206c2c1b17129ad20ac6c4b1ca41db90e4212fd8a400",
+    "exp2\\report.py": "506e51e7b8a0f4ccaec4a971bb902d04a3f8a96fb94008e434c9010a9698c382",
+    "exp2\\resources.py": "a9d08e02e13f1fa639d38c79e1413f3e41e9e236fceb975628dc5241c679c914",
+    "exp2\\runner.py": "644bc73f55af1c15c57de972b6be139e8fb5c9022dad05a7b8fec1a1c541600c",
+    "exp2\\scaling.py": "b40a7a88a939887fe567403264349fabd2c56adb010c046b972b51afbfb6a78f",
+    "exp2\\tests.py": "33880ffaf3092f73f634b8e64e55099b533df584c5600677e8be0d7e2b5dbc4a",
+    "main.py": "207752dc41b2fb35e239d8148921ad6141bb72de8f56540cc2b162b56086f771",
+    "bootstrap_local.py": "4fec524353e9f0428dbeda80894aa901b49330852a464b3d2baecc79d994dc9d"
+  },
+  "manifest_sha256": "43d9f5d15e2e5e448e2ced1f21038e7d842549281917829cf3b003ce75933cbb",
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "scientific_scope": "Uncalibrated reference vessel / actual AIS and CMEMS"
+}

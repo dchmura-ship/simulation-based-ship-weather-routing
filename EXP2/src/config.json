@@ -1,0 +1,180 @@
+{
+  "schema_version": 2,
+  "study_label": "Baltic AIS / reference vessel / algorithm comparison",
+  "ais_dir": "data/external/ais",
+  "waves": "data/external/environment/cmems_mod_bal_wav_anfc_PT1H-i_1776258766392.nc",
+  "currents": "data/external/environment/cmems_mod_bal_phy_anfc_PT1H-i_1776255685064.nc",
+  "land_mask": null,
+  "ais_timezone": "UTC",
+  "ais_timezone_basis": "DMA exporter UTC convention; source CSV has no offset; inherited Exp1 evidence in documentation",
+  "model": {
+    "name": "reference_speed_controlled_vessel_v1",
+    "calibrated_to_real_vessel": false,
+    "design_speed_m_s": 6.0,
+    "design_shaft_power_kw": 800.0,
+    "max_shaft_power_kw": 2400.0,
+    "propulsive_efficiency": 0.65,
+    "sfoc_g_kwh": 200.0,
+    "hotel_power_kw": 30.0,
+    "co2_kg_per_kg_fuel": 3.206,
+    "fuel_lhv_mj_kg": 42.7,
+    "wave_resistance_factor": 0.15,
+    "wave_scale_m": 2.0,
+    "speed_response_s": 120.0,
+    "turn_rate_deg_s": 0.5,
+    "min_speed_m_s": 3.0,
+    "max_speed_m_s": 8.0,
+    "exposure_wave_scale_m": 2.0,
+    "exposure_current_scale_m_s": 0.5,
+    "exposure_current_weight": 0.25
+  },
+  "selection": {
+    "max_cases": 30,
+    "min_cases": 30,
+    "min_displacement_m": 40000.0,
+    "target_displacement_m": 60000.0,
+    "max_gap_s": 600.0,
+    "min_points": 60,
+    "max_position_speed_m_s": 18.0,
+    "min_sog_knots": 3.0,
+    "max_sog_knots": 30.0,
+    "ship_types": [
+      "Cargo",
+      "Tanker",
+      "Passenger"
+    ],
+    "corridor_half_width_m": 6000.0,
+    "horizon_factor": 2.5,
+    "max_horizon_s": 43200.0,
+    "coverage_spacing_m": 1000.0,
+    "max_candidates": 400,
+    "sampling": "10 cases per variability tercile, fixed random seed; no optimization outcomes",
+    "selection_seed": 20261117,
+    "excluded_pilot_mmsi": [
+      218797000,
+      667002491,
+      538009203,
+      266435000,
+      304972000
+    ]
+  },
+  "simulation": {
+    "dt_s": 30.0,
+    "verification_dt_s": 15.0,
+    "goal_radius_m": 1000.0,
+    "waypoint_radius_m": 400.0,
+    "max_segment_check_m": 250.0,
+    "control_waypoints": 8,
+    "convergence_objective_rtol": 0.03,
+    "convergence_endpoint_m": 200.0
+  },
+  "graph": {
+    "spacing_m": [
+      2000.0,
+      4000.0
+    ],
+    "time_bin_s": [
+      300.0,
+      900.0
+    ],
+    "nominal_speed_m_s": 6.0,
+    "edge_sample_spacing_m": 500.0,
+    "max_expansions": 150000,
+    "heuristic": "zero",
+    "smoothing": false,
+    "seed_spacing_m": 2000.0,
+    "seed_time_bin_s": 300.0
+  },
+  "optimization": {
+    "pilot_population": 24,
+    "pilot_budget": 120,
+    "pilot_seeds": [
+      42,
+      43,
+      44
+    ],
+    "full_population": 40,
+    "full_budget": 600,
+    "full_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "sbx_probability": 0.9,
+    "sbx_eta": 15,
+    "mutation_eta": 20,
+    "seed_fallback": "identical_random_population"
+  },
+  "analysis": {
+    "weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "hv_reference": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "empty_front_hv": 0.0,
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 20261117,
+    "formal_endpoints": [
+      "success",
+      "hv",
+      "fuel_common_feasible"
+    ],
+    "descriptive_metrics": [
+      "fuel_kg",
+      "time_s",
+      "exposure_s",
+      "co2_kg",
+      "energy_mj",
+      "final_error_m",
+      "hv",
+      "optimizer_s",
+      "procedure_s",
+      "rss_peak_mib"
+    ],
+    "secondary_endpoints": [
+      "time_s",
+      "exposure_s",
+      "final_error_m",
+      "procedure_s"
+    ]
+  },
+  "validation": {
+    "pilot_cases": 5,
+    "pilot_population": 8,
+    "pilot_budget": 16,
+    "pilot_seeds": [
+      42
+    ],
+    "required_seed_feasible_cases": 3
+  },
+  "scaling": {
+    "enabled": true,
+    "case_count": 3,
+    "population_sizes": [
+      20,
+      40,
+      80
+    ],
+    "fixed_budget": 240,
+    "budget_levels": [
+      80,
+      160,
+      320
+    ],
+    "fixed_population": 40,
+    "repeats": 3,
+    "seed_base": 90210
+  }
+}

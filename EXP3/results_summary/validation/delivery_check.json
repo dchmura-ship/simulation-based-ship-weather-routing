@@ -1,0 +1,18 @@
+{
+  "fingerprint_verified": true,
+  "full_started": false,
+  "numerical_checks_passed": 16,
+  "numerical_checks_total": 16,
+  "original_files_checked": 58,
+  "pilot_calls": 50928,
+  "ready": true,
+  "resume_passed": true,
+  "tests": 36,
+  "visual_review": [
+    "map",
+    "controls",
+    "optimization_convergence",
+    "nominal_tradeoffs",
+    "robustness"
+  ]
+}

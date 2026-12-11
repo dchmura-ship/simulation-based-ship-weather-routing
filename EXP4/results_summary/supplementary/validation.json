@@ -1,0 +1,27 @@
+{
+  "source_run_hash": "2d0b83f090a81614ed21577b50d6533007bdb1aa957fd0056f5307397c7fbde4",
+  "files": 32460,
+  "extracted_counts": {
+    "evaluations": 389520000,
+    "feasible_candidates": 78772322,
+    "front_points": 1835012,
+    "checkpoints": 4881000,
+    "model_updates": 1945980
+  },
+  "indicator_unit_checks": {
+    "randomized_2d_comparisons": 150,
+    "max_igd_absolute_error": 0.0,
+    "empty_front_HV": 0,
+    "empty_front_IGD_plus": null
+  },
+  "convergence_checks": {
+    "final_runs_checked": 32460,
+    "checkpoints_checked": 4881000,
+    "maximum_final_HV_difference_from_previous_audit": 2.6645352591003757e-15,
+    "empty_front_semantics": "HV=0; IGD+ undefined"
+  },
+  "new_optimizer_evaluations": 0,
+  "new_simulator_evaluations": 0,
+  "optimizer_simulator_import_guard_enabled": true,
+  "raw_result_source_policy": "read only"
+}

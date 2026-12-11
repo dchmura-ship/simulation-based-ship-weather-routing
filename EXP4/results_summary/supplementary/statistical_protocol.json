@@ -1,0 +1,23 @@
+{
+  "unit": "vessel",
+  "restart_aggregation": "arithmetic mean of available values within a case",
+  "paired_support": "intersect available cases within each vessel before comparing methods",
+  "wilcoxon": {
+    "alternative": "two-sided",
+    "zero_method": "wilcox",
+    "p_value_method": "exhaustive sign permutations",
+    "effect": "rank_biserial=(positive_rank_sum-negative_rank_sum)/nonzero_rank_sum",
+    "holm_family": "all available method-pair comparisons within the same configuration_id and metric"
+  },
+  "friedman": {
+    "minimum_methods": 3,
+    "minimum_complete_vessels": 3,
+    "p_value_method": "chi-square approximation; small-sample caution",
+    "additional_holm_family": "available metrics within the same configuration_id"
+  },
+  "single_method_sensitivity": "between-method tests are not applicable; no across-parameter tests substituted",
+  "missing_IGD_plus": "excluded with available-observation counts; never replaced by zero",
+  "objective_metrics": "only selected feasible representatives",
+  "cross_physical_model_indicator_tests": false,
+  "note": "This supplementary protocol makes matched-case support and exact sign-permutation inference explicit; it should be cited instead of assuming every p-value uses the earlier summary-report implementation."
+}

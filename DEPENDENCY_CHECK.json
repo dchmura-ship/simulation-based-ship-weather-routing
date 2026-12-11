@@ -1,0 +1,35 @@
+{
+  "numpy": {
+    "import": "passed",
+    "version": "2.4.6"
+  },
+  "pandas": {
+    "import": "passed",
+    "version": "3.0.6"
+  },
+  "scipy": {
+    "import": "passed",
+    "version": "1.18.1"
+  },
+  "matplotlib": {
+    "import": "passed",
+    "version": "3.11.2"
+  },
+  "pymoo": {
+    "import": "passed",
+    "version": "0.6.2"
+  },
+  "pyproj": {
+    "import": "passed",
+    "version": "3.8.0"
+  },
+  "xarray": {
+    "import": "passed",
+    "version": "2026.7.0"
+  },
+  "netCDF4": {
+    "import": "failed",
+    "version": "1.7.4",
+    "error": "Import failed in bounded subprocess; see host/runtime restriction noted in validation report."
+  }
+}

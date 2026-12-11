@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.lock
+*.tmp
+*.log
+work/
+**/cache/
+**/data/external/
+**/prepared/
+**/results/
+*.nc
+*.grib
+*.grb
+*.json.gz

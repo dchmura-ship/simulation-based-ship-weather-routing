@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Draft metadata only. Confirm authors, release version, manuscript details and DOI before citing or publishing."
+title: "Simulation-Based Multiobjective Optimization for Ship Weather Routing: Reproducibility Repository"
+type: software
+version: "0.0.0-audit-draft"
+authors:
+  - name: "AUTHOR METADATA PENDING CONFIRMATION"
+abstract: "Audited preparation with verified EXP1, EXP2, EXP3 controlspace v3 and EXP4 evidence; final manuscript and release approvals remain outstanding."
